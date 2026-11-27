@@ -2,7 +2,7 @@ Foto di folder img/:
 - goa-ngeleng.jpg  : foto asli (sudah terpasang)
 - batik-tulus.jpg  : foto asli batik (sudah terpasang di kartu Batik Tulus)
 - meubel-bambu.jpg : foto asli meubel bambu (sudah terpasang)
-- Semua file .svg  : ILUSTRASI sementara (hutan pinus, karawitan, persawahan, dan 8 kartu UMKM).
+- Semua file .svg  : ILUSTRASI sementara (hutan pinus, karawitan, persawahan, dan 7 kartu UMKM).
   Ganti dengan foto asli kalau sudah ada: taruh di img/ lalu isi field img:"img/nama-file.jpg"
   pada array UMKM di desa-mulusan.html. Rekomendasi foto: lebar 1200 px, di bawah 300 KB.
 Jika gambar gagal dimuat, kartu otomatis memakai gradasi + emoji.
