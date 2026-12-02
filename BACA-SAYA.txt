@@ -1,8 +1,7 @@
-Foto di folder img/:
-- goa-ngeleng.jpg  : foto asli (sudah terpasang)
-- batik-tulus.jpg  : foto asli batik (sudah terpasang di kartu Batik Tulus)
-- meubel-bambu.jpg : foto asli meubel bambu (sudah terpasang)
-- Semua file .svg  : ILUSTRASI sementara (hutan pinus, karawitan, persawahan, dan 7 kartu UMKM).
-  Ganti dengan foto asli kalau sudah ada: taruh di img/ lalu isi field img:"img/nama-file.jpg"
-  pada array UMKM di desa-mulusan.html. Rekomendasi foto: lebar 1200 px, di bawah 300 KB.
-Jika gambar gagal dimuat, kartu otomatis memakai gradasi + emoji.
+VERSI v6 (1 Desember 2026)
+Cara memakai: salin isi folder ini ke repo situs (jangan timpa folder .git).
+Perubahan v6:
+- WhatsApp & Instagram Batik Tulus dipasang lagi (bersumber dari wawancara ketua kelompok di Fakta9); tetap bertanda perlu konfirmasi.
+- Tahun berdiri Batik Tulus tidak lagi ditulis di teks kartu (sumber berbeda 2019/2020).
+- Catatan tinggi dinding Goa Ngeleng ditambahkan; FAQ desa wisata resmi; catatan Karang Taruna.
+Dokumen validasi ada di paket terpisah (jangan di-upload ke situs publik).
