@@ -2,9 +2,12 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Desa Wisata Mulusan – Paliyan, Gunungkidul</title>
 <meta name="theme-color" content="#2f6b45">
+<meta name="color-scheme" content="light dark">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Desa Wisata Mulusan – Paliyan, Gunungkidul">
 <meta property="og:description" content="Goa Ngeleng, persawahan, dan katalog UMKM warga Mulusan.">
@@ -96,7 +99,7 @@ nav ul a.act{background:color-mix(in srgb,var(--brand) 16%,transparent);color:va
 #count{color:var(--muted);font-size:14px;margin:-8px 0 16px}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
 .rv.in{opacity:1;transform:none}
-#top{position:fixed;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:20px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.16);opacity:0;pointer-events:none;transition:opacity .2s}
+#top{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:20px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.16);opacity:0;pointer-events:none;transition:opacity .2s}
 #top.show{opacity:1;pointer-events:auto}
 .card p{line-height:1.6}
 .wa:hover{filter:brightness(1.08)}
@@ -114,7 +117,7 @@ nav ul a.act{background:color-mix(in srgb,var(--brand) 16%,transparent);color:va
 .links .wa{margin-top:0}
 .links .ig{background:color-mix(in srgb,var(--brand) 14%,transparent);color:var(--brand)}
 .links .ig:hover{background:color-mix(in srgb,var(--brand) 24%,transparent)}
-dialog#lb{border:0;border-radius:16px;padding:0;max-width:min(92vw,900px);width:100%;background:var(--card);color:var(--ink);overflow:hidden}
+dialog#lb{margin:auto;border:0;border-radius:16px;padding:0;max-width:min(92vw,900px);width:100%;background:var(--card);color:var(--ink);overflow:hidden}
 dialog#lb::backdrop{background:rgba(0,0,0,.72)}
 #lb img{display:block;width:100%;max-height:78vh;object-fit:contain;background:#000}
 #lb figcaption{padding:12px 16px;font-size:14.5px;display:flex;justify-content:space-between;gap:12px;align-items:center}
@@ -134,7 +137,7 @@ footer a{color:var(--brand);font-weight:600}
 .faq summary:after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1}
 .faq details[open] summary:after{content:"−"}
 .faq details p{color:var(--muted);padding:0 0 16px}
-.mapbox{width:100%;height:240px;border:0;border-radius:12px;margin-bottom:12px;background:var(--line)}
+.mapbox{width:100%;height:clamp(220px,40vw,300px);border:0;border-radius:12px;margin-bottom:12px;background:var(--line)}
 .meta{font-size:13px;color:var(--muted)}
 .share{margin-top:12px}
 .mks{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
@@ -147,9 +150,48 @@ footer a{color:var(--brand);font-weight:600}
 .legend .mk{margin:0 4px 0 0}
 .nomark .mk,.nomark .mks,.nomark .mkn,.nomark .legend{display:none!important}
 .stat .mk{margin-top:6px}
+.ph[data-zoom]:focus-visible,.gal figure:focus-visible{outline:3px solid var(--brand2);outline-offset:-3px}
+#lb .lbn{display:flex;gap:6px;flex-shrink:0}
+#lb .lbn button{min-width:40px}
+#lb .cnt{color:var(--muted);font-size:13px;margin-left:8px}
+#empty .chip{margin-top:10px}
 .loc{align-self:flex-start;margin-top:6px;font-size:14px;font-weight:600;color:var(--brand)}
 .loc:hover{text-decoration:underline}
 .links .loc{flex:1;text-align:center;padding:9px 12px;border-radius:10px;margin:0;align-self:auto;background:color-mix(in srgb,var(--brand) 14%,transparent)}
+
+/* ---- responsif v4 ---- */
+html{-webkit-text-size-adjust:100%}
+img,iframe{max-width:100%}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px}
+.btnrow .btn{text-align:center}
+#menu{display:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 10px;cursor:pointer;margin-left:8px;font-size:18px;line-height:1.2}
+header .wrap{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+#lb figcaption{flex-wrap:wrap}
+@media (min-width:1280px){.wrap{max-width:1180px}.grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}}
+@media (max-width:900px){nav ul a{padding:8px 9px}.hero{padding:72px 0 72px}}
+@media (max-width:720px){
+  #menu{display:block}
+  nav{position:relative}
+  nav ul{display:none;position:absolute;top:100%;left:-14px;right:-14px;flex-direction:column;gap:2px;padding:8px 14px 14px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(0,0,0,.12);overflow:visible}
+  nav ul.open{display:flex}
+  nav ul a{display:flex;align-items:center;min-height:46px;padding:8px 12px;font-size:16px}
+  #theme,#menu{min-width:42px;min-height:42px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .tools input{min-width:0;flex-basis:100%;min-height:46px}
+  .chip{min-height:42px}
+}
+@media (max-width:480px){
+  .btns .btn,.btnrow .btn{flex:1 1 100%;text-align:center;min-height:46px}
+  .hero{padding:52px 0 64px}
+  .hero-facts{flex-direction:column;gap:6px}
+  .card .ph{height:190px}
+  .box{padding:18px}
+  .legend{font-size:13px}
+  .links a{white-space:normal}
+  footer{padding:24px 0 80px}
+}
+@media (max-width:360px){.stats{grid-template-columns:1fr}.logo{font-size:15px}}
+@media (max-height:480px) and (orientation:landscape){header{position:static}.hero{padding:40px 0 56px}}
 </style>
 </head>
 <body>
@@ -157,7 +199,7 @@ footer a{color:var(--brand);font-weight:600}
 <header><div class="wrap"><nav aria-label="Navigasi utama">
   <a class="logo" href="#beranda">🌲 <span class="hm">Desa </span>Mulusan</a>
   <div style="display:flex;align-items:center;min-width:0">
-    <ul>
+    <ul id="mainnav">
       <li><a href="#profil">Profil</a></li>
       <li><a href="#wisata">Wisata</a></li>
       <li><a href="#umkm">UMKM</a></li>
@@ -165,7 +207,8 @@ footer a{color:var(--brand);font-weight:600}
       <li><a href="#faq">Tanya Jawab</a></li>
       <li><a href="#kontak">Kontak</a></li>
     </ul>
-    <button id="theme" aria-label="Ganti tema terang/gelap" aria-pressed="false" title="Ganti tema">◐</button>
+    <button id="theme" aria-label="Ganti tema terang/gelap" aria-pressed="false" title="Ganti tema">🌙</button>
+    <button id="menu" aria-label="Buka menu" aria-expanded="false" aria-controls="mainnav">☰</button>
   </div>
 </nav></div></header>
 
@@ -175,7 +218,7 @@ footer a{color:var(--brand);font-weight:600}
   <h1>Selamat datang di<br>Desa Wisata Mulusan</h1>
   <p>Desa binaan Kementerian Pariwisata dan Ekonomi Kreatif dengan Goa Ngeleng, persawahan, dan produk UMKM buatan warga.</p>
   <div class="btns"><a class="btn p" href="#umkm">Lihat Katalog UMKM</a><a class="btn o" href="#wisata">Jelajahi Wisata</a></div>
-  <div class="hero-facts"><span>Piagam desa wisata Kemenparekraf 2023</span><span>8 usaha warga di katalog</span><span>Wisata alam, budaya, dan edukasi</span></div>
+  <div class="hero-facts"><span>Piagam desa wisata Kemenparekraf 2023</span><span id="factUmkm">8 usaha warga di katalog</span><span>Wisata alam, budaya, dan edukasi</span></div>
 </div></div>
 
 <section id="profil"><div class="wrap">
@@ -208,7 +251,7 @@ footer a{color:var(--brand);font-weight:600}
   <p class="lead">Desa Wisata Mulusan menerima piagam desa wisata binaan Kementerian Pariwisata dan Ekonomi Kreatif pada Januari 2023.</p>
   <p class="legend">Tanda penelusuran data: <span class="mk v">Perlu verifikasi</span> belum ada sumber yang menguatkan. <span class="mk l">Lokasi sulit dicari</span> lokasi atau kontak belum ditemukan. <span class="mk i">Ilustrasi sementara</span> gambar bukan foto asli.</p>
   <div class="grid">
-    <div class="card rv"><div class="ph" role="button" tabindex="0" data-zoom="img/goa-ngeleng.jpg" data-cap="Goa Ngeleng" style="background:linear-gradient(135deg,#8a7a5e,#c9b68a)">🦇<img src="img/goa-ngeleng.jpg" alt="Penjelajah di dalam Goa Ngeleng" loading="lazy" onerror="imgFail(this)"></div><div class="bd"><span class="tag">Wisata alam</span><h3>Goa Ngeleng</h3><p>Goa horizontal dengan doline (cekungan runtuhan atap) berdinding 40–80 meter. Bisa disusuri, dan menjelang sore kelelawar keluar dari goa. Perlu izin dan pendampingan warga.</p><div class="mks"><span class="mk v" title="Sumber: situs resmi kalurahan, Jadesta, artikel 2020–2023">Tarif, jam, akses, dan titik lokasi perlu dicek ke Pokdarwis. Tinggi dinding berbeda antar sumber (40–80 m; ±90 m di laporan KKN).</span></div></div></div>
+    <div class="card rv"><div class="ph" role="button" tabindex="0" data-zoom="img/goa-ngeleng.jpg" data-cap="Goa Ngeleng" style="background:linear-gradient(135deg,#8a7a5e,#c9b68a)">🦇<img src="img/goa-ngeleng.jpg" alt="Penjelajah di dalam Goa Ngeleng" loading="lazy" onerror="imgFail(this)"></div><div class="bd"><span class="tag">Wisata alam</span><h3>Goa Ngeleng</h3><p>Goa horizontal dengan doline (cekungan runtuhan atap) berdinding 40–80 meter. Bisa disusuri, dan menjelang sore kelelawar keluar dari goa. Perlu izin dan pendampingan warga.</p><div class="mks"><span class="mk v">Perlu verifikasi</span></div><p class="mkn">Tarif, jam, akses, dan titik lokasi perlu dicek ke Pokdarwis. Tinggi dinding berbeda antar sumber (40–80 m; ±90 m di laporan KKN). Sumber: situs resmi kalurahan, Jadesta, artikel 2020–2023.</p></div></div>
     <div class="card rv"><div class="ph" style="background:linear-gradient(135deg,#6b4c8a,#b9a1d1)">🎶<img src="img/karawitan-laras-mudo.svg" alt="Karawitan Laras Mudo" loading="lazy" onerror="imgFail(this)"></div><div class="bd"><span class="tag">Budaya</span><h3>Karawitan Laras Mudo</h3><p>Kesenian karawitan yang melibatkan siswa SD dan MTs untuk melestarikan budaya.</p><div class="mks"><span class="mk v">Perlu verifikasi</span><span class="mk l">Lokasi sulit dicari</span><span class="mk i">Ilustrasi sementara</span></div><p class="mkn">Nama kelompok dan keterlibatan siswa SD/MTs belum ditemukan di sumber online. Tanyakan ke perangkat kalurahan.</p></div></div>
     <div class="card rv"><div class="ph" style="background:linear-gradient(135deg,#3f8a5a,#cfe3a1)">🌾<img src="img/persawahan.svg" alt="Persawahan Mulusan" loading="lazy" onerror="imgFail(this)"></div><div class="bd"><span class="tag">Alam</span><h3>Persawahan</h3><p>Persawahan termasuk potensi lokal desa. Sebagian besar warga bermata pencaharian sebagai petani.</p><div class="mks"><span class="mk l">Lokasi sulit dicari</span><span class="mk i">Ilustrasi sementara</span></div><p class="mkn">Lokasi hamparan sawah yang akan difoto belum ditentukan.</p></div></div>
   </div>
@@ -223,17 +266,18 @@ footer a{color:var(--brand);font-weight:600}
   </div>
   <p id="count" aria-live="polite"></p>
   <div class="grid" id="list"></div>
-  <div id="empty">Belum ada produk yang cocok dengan pencarian.</div>
+  <noscript><p class="lead">Aktifkan JavaScript untuk melihat katalog UMKM.</p></noscript>
+  <div id="empty">Belum ada produk yang cocok dengan pencarian.<br><button class="chip" id="reset" type="button">Reset pencarian</button></div>
 </div></section>
 
 <section id="galeri"><div class="wrap">
   <h2>Galeri</h2>
   <p class="lead">Potret kegiatan dan produk warga Mulusan. Klik foto untuk memperbesar.</p>
   <div class="gal">
-    <figure role="button" tabindex="0" data-zoom="img/goa-ngeleng.jpg" data-cap="Goa Ngeleng"><img src="img/goa-ngeleng.jpg" alt="Penjelajah di dalam Goa Ngeleng" loading="lazy"><figcaption>Goa Ngeleng</figcaption></figure>
-    <figure role="button" tabindex="0" data-zoom="img/batik-tulus.jpg" data-cap="Batik Tulus"><img src="img/batik-tulus.jpg" alt="Batik cap Batik Tulus" loading="lazy"><figcaption>Batik Tulus</figcaption></figure>
-    <figure role="button" tabindex="0" data-zoom="img/meubel-bambu.jpg" data-cap="Meubel Bambu"><img src="img/meubel-bambu.jpg" alt="Perabot dari bambu" loading="lazy"><figcaption>Meubel Bambu</figcaption></figure>
-    <figure role="button" tabindex="0" data-zoom="img/bawang-merah-penuh.jpg" data-cap="Lahan Bawang Merah"><img src="img/bawang-merah-kartu.jpg" alt="Petani menyiram lahan bawang merah" loading="lazy"><figcaption>Lahan Bawang Merah</figcaption></figure>
+    <figure role="button" tabindex="0" data-zoom="img/goa-ngeleng.jpg" data-cap="Goa Ngeleng"><img src="img/goa-ngeleng.jpg" alt="Penjelajah di dalam Goa Ngeleng" loading="lazy" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Goa Ngeleng</figcaption></figure>
+    <figure role="button" tabindex="0" data-zoom="img/batik-tulus.jpg" data-cap="Batik Tulus"><img src="img/batik-tulus.jpg" alt="Batik cap Batik Tulus" loading="lazy" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Batik Tulus</figcaption></figure>
+    <figure role="button" tabindex="0" data-zoom="img/meubel-bambu.jpg" data-cap="Meubel Bambu"><img src="img/meubel-bambu.jpg" alt="Perabot dari bambu" loading="lazy" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Meubel Bambu</figcaption></figure>
+    <figure role="button" tabindex="0" data-zoom="img/bawang-merah-penuh.jpg" data-cap="Lahan Bawang Merah"><img src="img/bawang-merah-kartu.jpg" alt="Petani menyiram lahan bawang merah" loading="lazy" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Lahan Bawang Merah</figcaption></figure>
   </div>
 </div></section>
 
@@ -261,16 +305,18 @@ footer a{color:var(--brand);font-weight:600}
     </div>
     <div class="box"><h3>Peta</h3>
       <iframe class="mapbox" title="Peta Kalurahan Mulusan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Mulusan+Paliyan+Gunungkidul&output=embed"></iframe>
+      <div class="btnrow">
       <a class="btn p" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mulusan+Paliyan+Gunungkidul">Buka di Google Maps</a>
-      <a class="btn p" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Mulusan+Paliyan+Gunungkidul" style="margin-left:8px">Petunjuk arah</a>
-      <button class="btn p share" id="share" type="button" style="margin-left:8px">Bagikan situs</button>
+      <a class="btn p" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Mulusan+Paliyan+Gunungkidul">Petunjuk arah</a>
+      <button class="btn p share" id="share" type="button" style="margin-top:0">Bagikan situs</button>
+      </div>
     </div>
   </div>
 </div></section>
 </main>
 
 <footer><div class="wrap">© 2026 Desa Wisata Mulusan · Dikembangkan oleh mahasiswa KKNT Kelompok 19, Universitas Duta Bangsa Surakarta, 2026<br><a href="#beranda">Kembali ke atas</a></div></footer>
-<dialog id="lb" aria-label="Foto diperbesar"><figure style="margin:0"><img alt=""><figcaption><span></span><button type="button" id="lbx">Tutup ✕</button></figcaption></figure></dialog>
+<dialog id="lb" aria-label="Foto diperbesar"><figure style="margin:0"><img alt=""><figcaption><span><b id="lbt"></b><i class="cnt" id="lbc" style="font-style:normal"></i></span><div class="lbn"><button type="button" id="lbp" aria-label="Foto sebelumnya">‹</button><button type="button" id="lbn" aria-label="Foto berikutnya">›</button><button type="button" id="lbx">Tutup ✕</button></div></figcaption></figure></dialog>
 <button id="top" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
 
 <script>
@@ -293,6 +339,8 @@ var UMKM = [
 
 if(!TANDA) document.documentElement.classList.add("nomark");
 var cat = "Semua", term = "";
+var fu=document.getElementById("factUmkm"); if(fu) fu.textContent = UMKM.length+" usaha warga di katalog";
+function norm(s){return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
 var list = document.getElementById("list"), empty = document.getElementById("empty");
 var cats = ["Semua"].concat(UMKM.map(function(x){return x.c}).filter(function(v,i,a){return a.indexOf(v)===i}));
 
@@ -301,9 +349,9 @@ function waLink(num, text){return "https://wa.me/"+(num||WA_ADMIN)+"?text="+enco
 
 function isPhoto(p){return /\.jpe?g$/i.test(p||"")}
 function render(){
-  var t = term.toLowerCase();
+  var t = norm(term.trim());
   var items = UMKM.filter(function(u){
-    return (cat==="Semua"||u.c===cat) && (u.n+" "+u.d+" "+u.c).toLowerCase().indexOf(t)>-1;
+    return (cat==="Semua"||u.c===cat) && norm(u.n+" "+u.d+" "+u.c).indexOf(t)>-1;
   });
   list.innerHTML = items.map(function(u){
     var zoom = isPhoto(u.img) ? ' role="button" tabindex="0" data-zoom="'+esc(u.full||u.img)+'" data-cap="'+esc(u.n)+'"' : '';
@@ -321,12 +369,13 @@ function render(){
 }
 function renderChips(){
   var box = document.getElementById("chips");
-  box.innerHTML = cats.map(function(c){return '<button class="chip'+(c===cat?' on':'')+'" aria-pressed="'+(c===cat)+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join("");
+  box.innerHTML = cats.map(function(c){return '<button class="chip'+(c===cat?' on':'')+'" aria-pressed="'+(c===cat)+'" data-c="'+esc(c)+'">'+esc(c)+' <small>('+(c==="Semua"?UMKM.length:UMKM.filter(function(u){return u.c===c}).length)+')</small></button>'}).join("");
 }
 document.getElementById("chips").addEventListener("click", function(e){
   var b = e.target.closest(".chip"); if(!b) return;
   cat = b.getAttribute("data-c"); renderChips(); render();
 });
+document.getElementById("reset").addEventListener("click", function(){ term=""; cat="Semua"; document.getElementById("q").value=""; renderChips(); render(); });
 document.getElementById("q").addEventListener("input", function(e){term = e.target.value; render();});
 if(WA_ADMIN){document.getElementById("waRow").style.display="";document.getElementById("waMain").href = waLink("", "Halo, saya ingin bertanya tentang Desa Wisata Mulusan.");}
 
@@ -335,7 +384,7 @@ var themeBtn = document.getElementById("theme");
 function setTheme(t){
   root.setAttribute("data-theme", t);
   themeBtn.setAttribute("aria-pressed", t==="dark");
-  themeBtn.textContent = t==="dark" ? "☀" : "◐";
+  themeBtn.textContent = t==="dark" ? "☀️" : "🌙";
   try{localStorage.setItem("theme", t)}catch(e){}
 }
 try{var saved = localStorage.getItem("theme"); if(saved) setTheme(saved);}catch(e){}
@@ -349,22 +398,52 @@ renderChips(); render();
 document.getElementById("share").addEventListener("click", function(){
   var d = {title:document.title, text:"Desa Wisata Mulusan, Paliyan, Gunungkidul", url:location.href.split("#")[0]};
   if(navigator.share){ navigator.share(d).catch(function(){}); }
-  else if(navigator.clipboard){ navigator.clipboard.writeText(d.url).then(function(){ var b=document.getElementById("share"); b.textContent="Tautan disalin ✓"; setTimeout(function(){b.textContent="Bagikan situs"},2000); }); }
+  else if(navigator.clipboard){ navigator.clipboard.writeText(d.url).then(function(){ var b=document.getElementById("share"); b.textContent="Tautan disalin ✓"; setTimeout(function(){b.textContent="Bagikan situs"},2000); }).catch(function(){ prompt("Salin tautan:", d.url); }); }
+  else { prompt("Salin tautan:", d.url); }
 });
 
 /* foto diperbesar */
-var lb = document.getElementById("lb"), lbImg = lb.querySelector("img"), lbCap = lb.querySelector("span");
+var lb = document.getElementById("lb"), lbImg = lb.querySelector("img"), lbT = document.getElementById("lbt"), lbC = document.getElementById("lbc");
+var lbGroup = [], lbIdx = 0;
+function lbShow(i){
+  lbIdx = (i + lbGroup.length) % lbGroup.length;
+  var el = lbGroup[lbIdx], cap = el.getAttribute("data-cap")||"";
+  lbImg.src = el.getAttribute("data-zoom"); lbImg.alt = cap; lbT.textContent = cap;
+  lbC.textContent = lbGroup.length>1 ? "  " + (lbIdx+1) + "/" + lbGroup.length : "";
+}
 function openLb(el){
   if(!lb.showModal) return;
-  lbImg.src = el.getAttribute("data-zoom"); lbImg.alt = el.getAttribute("data-cap")||"";
-  lbCap.textContent = el.getAttribute("data-cap")||""; lb.showModal();
+  var sec = el.closest("section");
+  lbGroup = [].slice.call((sec||document).querySelectorAll("[data-zoom]"));
+  lbShow(Math.max(0, lbGroup.indexOf(el)));
+  var multi = lbGroup.length>1;
+  document.getElementById("lbp").style.display = document.getElementById("lbn").style.display = multi ? "" : "none";
+  lb.showModal();
 }
 document.addEventListener("click", function(e){ var z = e.target.closest("[data-zoom]"); if(z) openLb(z); });
 document.addEventListener("keydown", function(e){
+  if(lb.open){
+    if(e.key==="ArrowRight"){ lbShow(lbIdx+1); } else if(e.key==="ArrowLeft"){ lbShow(lbIdx-1); }
+    return;
+  }
   if((e.key==="Enter"||e.key===" ") && e.target.matches && e.target.matches("[data-zoom]")){ e.preventDefault(); openLb(e.target); }
 });
+document.getElementById("lbp").addEventListener("click", function(){ lbShow(lbIdx-1); });
+document.getElementById("lbn").addEventListener("click", function(){ lbShow(lbIdx+1); });
+var tx=null;
+lbImg.addEventListener("touchstart", function(e){ tx=e.touches[0].clientX; }, {passive:true});
+lbImg.addEventListener("touchend", function(e){ if(tx===null||lbGroup.length<2) return; var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50) lbShow(lbIdx+(dx<0?1:-1)); tx=null; });
 document.getElementById("lbx").addEventListener("click", function(){ lb.close(); });
 lb.addEventListener("click", function(e){ if(e.target===lb) lb.close(); });
+
+/* menu mobile */
+var menuBtn = document.getElementById("menu"), mainNav = document.getElementById("mainnav");
+function setMenu(o){ mainNav.classList.toggle("open", o); menuBtn.setAttribute("aria-expanded", o); menuBtn.textContent = o ? "✕" : "☰"; menuBtn.setAttribute("aria-label", o ? "Tutup menu" : "Buka menu"); }
+menuBtn.addEventListener("click", function(){ setMenu(!mainNav.classList.contains("open")); });
+mainNav.addEventListener("click", function(e){ if(e.target.closest("a")) setMenu(false); });
+document.addEventListener("keydown", function(e){ if(e.key==="Escape" && mainNav.classList.contains("open")){ setMenu(false); menuBtn.focus(); } });
+document.addEventListener("click", function(e){ if(mainNav.classList.contains("open") && !e.target.closest("header")) setMenu(false); });
+window.addEventListener("resize", function(){ if(window.innerWidth>720) setMenu(false); });
 
 /* nav aktif, tombol ke atas, animasi muncul */
 var navLinks = document.querySelectorAll("nav ul a");
