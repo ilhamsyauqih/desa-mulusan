@@ -1,7 +1,9 @@
-VERSI v6 (1 Desember 2026)
-Cara memakai: salin isi folder ini ke repo situs (jangan timpa folder .git).
-Perubahan v6:
-- WhatsApp & Instagram Batik Tulus dipasang lagi (bersumber dari wawancara ketua kelompok di Fakta9); tetap bertanda perlu konfirmasi.
-- Tahun berdiri Batik Tulus tidak lagi ditulis di teks kartu (sumber berbeda 2019/2020).
-- Catatan tinggi dinding Goa Ngeleng ditambahkan; FAQ desa wisata resmi; catatan Karang Taruna.
-Dokumen validasi ada di paket terpisah (jangan di-upload ke situs publik).
+VERSI v35 (4 Desember 2026)
+Perubahan v35: judul "Kontak & Lokasi" diganti "Lokasi" (belum ada kontak), teks FAQ disesuaikan.
+Perubahan v34: perbaikan bug judul bagian (h2) yang tidak pernah muncul, halaman tidak lagi bisa digeser ke samping di HP, logo tidak lagi bergoyang (buram).
+Perubahan v33: menu "Kontak" dihapus dari navbar.
+Perubahan v32: animasi tambahan (kunang-kunang di hero, kilau judul, centang berdenyut, Ken Burns foto kartu, sorotan kursor di kartu, denyut tombol Lokasi/hero, chip bertahap, buka-tutup FAQ, hover kotak/pilar, tombol tema berputar, garis bawah footer, logo bergoyang). Semua mati otomatis bila perangkat memilih kurangi gerakan.
+Perubahan v31: tanda baru "Informasi seadanya" (informasi belum menyeluruh) di legenda dan kartu Persawahan.
+Perubahan v30: kartu Persawahan disamakan dengan Bawang Merah (tombol Lokasi, penanda "Lokasi sulit dicari" dihapus).
+Perubahan v29: WhatsApp Batik Tulus dihapus (salah). Perubahan v28: tombol Lokasi ditambahkan di Bakso Bakar Ika. Perubahan v27: kartu Persawahan memakai foto lahan bawang merah. Perubahan v26: animasi tambahan (daun jatuh di hero, tanda gulir, ripple tombol, stat melayang, garis menu, slider otomatis + zoom foto aktif) dan keterangan bahwa situs berdasarkan pengalaman mahasiswa KKNT Kelompok 19 UDB Surakarta 2026. Perubahan v25: tombol Lokasi ditambahkan di Perikanan (XGVV+R92 Mulusan). Perubahan v24: tombol Lokasi (Google Maps) ditambahkan di Bakso Beranak Pak Man. Perubahan v23: catatan hubungan tahu bakso dengan Pak Man dihapus dari Bakso Bakar Ika (tidak berhubungan). Perubahan v22: catatan sertifikat halal dihapus dari Bakso Bakar Ika. Perubahan v21: dipastikan Kayu Ukir Pak Sumarno bukan Sawung Joglo, catatan dihapus. Perubahan v20: foto ukir kayu dikonfirmasi milik Pak Sumarno, catatan verifikasi diperbarui. Perubahan v19: tombol Instagram Kayu Ukir Pak Sumarno dihapus. Perubahan v18: 6 foto bengkel ukir kayu di galeri + foto pada katalog Kayu Ukir Pak Sumarno (perlu dikonfirmasi pemiliknya). Perubahan v17: Galeri jadi slider geser kanan-kiri (swipe di HP, drag atau tombol panah di desktop) + 3 foto baru Warung Pak Man (depan, daftar menu, ruang makan). v16: 3 foto Goa Ngeleng. Foto yang tampak wajah orang tidak dimasukkan.
+
