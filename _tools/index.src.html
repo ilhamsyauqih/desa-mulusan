@@ -12,17 +12,17 @@
 <meta property="og:title" content="Desa Wisata Mulusan – Paliyan, Gunungkidul">
 <meta property="og:description" content="Goa Ngeleng, persawahan, dan katalog UMKM warga Mulusan.">
 <meta name="description" content="Desa Wisata Mulusan, Paliyan, Gunungkidul: profil desa, potensi wisata, dan katalog UMKM. Disusun berdasarkan pengalaman mahasiswa KKNT Kelompok 19, Universitas Duta Bangsa Surakarta, 2026.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌲%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="[[fav]]">
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristDestination","name":"Desa Wisata Mulusan","description":"Desa wisata di Kapanewon Paliyan, Kabupaten Gunungkidul, DI Yogyakarta: Goa Ngeleng, persawahan, dan UMKM warga.","address":{"@type":"PostalAddress","addressLocality":"Paliyan","addressRegion":"DI Yogyakarta","addressCountry":"ID"}}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;700&family=Montserrat:wght@500;800&display=swap">
 <noscript><style>.rv,.rx{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
 <style>
 :root{--bg:#f7f5ef;--card:#fff;--ink:#1d2b22;--muted:#5b6b61;--brand:#2f6b45;--brand2:#e0a43a;--line:#e3e0d4;--hero1:#1f4d33;--hero2:#3f8a5a;color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101712;--card:#18221b;--ink:#e8efe9;--muted:#9db0a3;--brand:#6cc08a;--brand2:#e8b857;--line:#2a372e;--hero1:#0f2b1c;--hero2:#235a39;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#101712;--card:#18221b;--ink:#e8efe9;--muted:#9db0a3;--brand:#6cc08a;--brand2:#e8b857;--line:#2a372e;--hero1:#0f2b1c;--hero2:#235a39;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
+html{scroll-behavior:smooth;scroll-padding-top:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1080px;margin:auto;padding:0 20px}
@@ -109,9 +109,9 @@ nav ul a.act{background:color-mix(in srgb,var(--brand) 16%,transparent);color:va
 /* ---- penyempurnaan v3 ---- */
 .hero .wrap{position:relative;z-index:1}
 .hero-facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:30px;font-size:14px;opacity:.9}
-.hero-facts span:before{content:"✓ ";color:var(--brand2);font-weight:700}
+.hero-facts span:before{content:"";width:1.15em;height:1.15em;margin-right:7px;vertical-align:-.22em;background:var(--brand2);-webkit-mask:[[m:check:2.6]] center/contain no-repeat;mask:[[m:check:2.6]] center/contain no-repeat}
 .ph[data-zoom]{cursor:zoom-in}
-.ph[data-zoom]:after{content:"🔍";position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;line-height:1;padding:6px 7px;border-radius:8px;opacity:0;transition:opacity .2s}
+.ph[data-zoom]:after{content:"";position:absolute;right:8px;bottom:8px;width:34px;height:34px;border-radius:10px;background:rgba(0,0,0,.55) [[b:zoom-in]] center/18px no-repeat;opacity:0;transition:opacity .2s}
 .ph[data-zoom]:hover:after,.ph[data-zoom]:focus-visible:after{opacity:1}
 .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .links a{flex:1;text-align:center;padding:9px 12px;border-radius:10px;font-weight:600;font-size:14px;white-space:nowrap}
@@ -236,7 +236,7 @@ h3{font-size:1.25rem;line-height:1.3}
 .mkn{background:color-mix(in srgb,var(--brand2) 15%,transparent);border-left:3px solid var(--brand2);border-radius:0 10px 10px 0;padding:8px 12px;font-size:13.5px;line-height:1.6;color:var(--ink)}
 .faq summary{font-size:1.06rem;padding:18px 0}
 .faq details p{font-size:1rem;line-height:1.8;max-width:64ch}
-.faq summary:after{display:inline-block;content:"+"!important;transition:transform .3s}
+.faq summary:after{display:inline-block;content:""!important;flex:none;align-self:center;width:20px;height:20px;background:var(--brand);-webkit-mask:[[m:plus]] center/contain no-repeat;mask:[[m:plus]] center/contain no-repeat;transition:transform .3s}
 .faq details[open] summary:after{transform:rotate(45deg)}
 .faq details::details-content{block-size:0;overflow:hidden;transition:block-size .35s ease,content-visibility .35s allow-discrete}
 .faq details[open]::details-content{block-size:auto}
@@ -377,33 +377,145 @@ footer a{background:linear-gradient(var(--brand2),var(--brand2)) 0 100%/0 2px no
 footer a:hover{background-size:100% 2px}
 .sbar,.strack{scroll-behavior:smooth}
 }
+
+/* ===== v40: navbar melayang ===== */
+header,header:hover{position:fixed;top:max(12px,env(safe-area-inset-top));left:0;right:0;z-index:20;background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+header nav{height:58px;gap:12px;position:relative;color:#fff}
+header nav:before{content:"";position:absolute;inset:0 -12px;border-radius:99px;z-index:-1;border:1px solid transparent;transition:background .3s,border-color .3s,box-shadow .3s}
+header.solid nav{color:var(--ink)}
+header.solid nav:before{background:color-mix(in srgb,var(--card) 86%,transparent);border-color:var(--line);box-shadow:0 12px 30px -16px rgba(0,0,0,.4);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%)}
+header .logo{color:inherit}header .logo .ic{color:inherit}header.solid .logo{color:var(--brand)}
+header nav>div{gap:8px}
+header nav ul{gap:2px;padding:4px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+header.solid nav ul{background:color-mix(in srgb,var(--brand) 8%,transparent);border-color:var(--line)}
+header nav ul a{display:block;border-radius:99px;padding:7px 14px;font-size:14px}
+header nav ul a:after{display:none}
+header nav ul a:hover{background:rgba(255,255,255,.2)}
+header nav ul a.act{background:#fff;color:#1f4d33}
+header.solid nav ul a.act{background:var(--brand);color:var(--card)}
+header #theme,header #menu{margin:0;width:42px;height:42px;padding:0;border-radius:50%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:inherit}
+header.solid #theme,header.solid #menu{background:var(--card);border-color:var(--line)}
+header nav ul li.m-only{display:none}
+.navcta{display:inline-flex;align-items:center;gap:10px;height:42px;padding:0 5px 0 18px;border-radius:99px;font-size:14px;font-weight:700;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3)}
+header.solid .navcta{border-color:var(--line);background:var(--card)}
+.navcta span{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#fff;color:#1f4d33}
+.navcta .ic{width:16px;height:16px;transform:rotate(-45deg)}
+section{scroll-margin-top:-8px}
+@media (max-width:720px){section{scroll-margin-top:24px}}
+div.phero{padding-top:104px}.art>.wrap>h1{margin-top:60px}.artg aside.side{top:92px}
+@media (min-width:961px){header .wrap{max-width:1220px}}
+@media (max-width:960px){
+  header .wrap{padding-left:22px;padding-right:22px}
+  header nav{height:56px}
+  header nav:before{inset:0 -10px}
+  header #menu{display:grid;place-items:center}
+  header nav ul,header.solid nav ul{display:none;position:absolute;top:calc(100% + 8px);left:-10px;right:-10px;flex-direction:column;align-items:stretch;padding:10px;border-radius:22px;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 18px 36px -14px rgba(0,0,0,.35);max-height:calc(100vh - 90px);overflow-y:auto}
+  header nav ul.open{display:flex}
+  header nav ul a{display:flex;align-items:center;min-height:44px;font-size:16px}
+  header nav ul a.act{background:var(--brand);color:var(--card)}
+  header nav ul li.m-only{display:block}
+  .navcta{display:none}
+}
+/* ===== v40: hero foto Goa Ngeleng ===== */
+.hero{background:var(--hero1);padding:128px 0 96px;min-height:min(100vh,800px);display:flex;align-items:center;isolation:isolate}
+.hero:after{z-index:2}
+.hero-bg{position:absolute;top:0;bottom:0;right:0;left:26%;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--hero1) 0,color-mix(in srgb,var(--hero1) 88%,transparent) 10%,color-mix(in srgb,var(--hero2) 46%,transparent) 26%,transparent 48%),linear-gradient(180deg,rgba(6,28,16,.68),transparent 26%,transparent 62%,rgba(6,28,16,.5))}
+.hero .leaves,.hero .flies{z-index:1;right:auto;width:48%;-webkit-mask:linear-gradient(90deg,#000 70%,transparent);mask:linear-gradient(90deg,#000 70%,transparent)}
+.hero .wrap{z-index:3;width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.htext{min-width:0;text-shadow:0 1px 14px rgba(5,30,16,.45)}
+.htext .btn{text-shadow:none}
+.hshots{display:flex;gap:12px;align-items:flex-end}
+.shot{position:relative;margin:0;width:108px;height:142px;flex:none;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.45);background:linear-gradient(160deg,rgba(255,255,255,.26),rgba(12,50,30,.5));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 18px 36px -18px rgba(0,0,0,.6)}
+.shot.big{width:172px;height:172px}
+.htext h1{text-shadow:none}
+.hero .cue{left:50%;right:auto;bottom:-62px}
+@media (max-height:760px){.hero .cue{display:none}}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph-ic{position:absolute;inset:0;display:grid;place-items:center;opacity:.8}.ph-ic .ic{width:30px;height:30px}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:22px 12px 11px;font-size:13px;font-weight:700;background:linear-gradient(transparent,rgba(5,30,16,.75))}
+@media (min-width:961px) and (max-width:1139px){.shot{width:90px;height:132px}.shot.big{width:140px;height:162px}.hero .wrap{gap:20px}}
+@media (max-width:960px){
+  .hero{min-height:0;display:block;padding:104px 0 84px}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}
+  .hshots{overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+  .shot{scroll-snap-align:start;width:132px;height:172px}.shot.big{width:200px;height:172px}
+}
+@media (max-width:720px){
+  .hero{padding:300px 0 84px}
+  .hero-bg{left:0;top:0;bottom:auto;height:400px}
+  .hero-bg:after{background:linear-gradient(180deg,rgba(6,28,16,.5),transparent 30%,transparent 50%,color-mix(in srgb,var(--hero1) 80%,transparent) 76%,var(--hero1))}
+  .hero .leaves,.hero .flies{top:330px;width:100%;-webkit-mask:linear-gradient(transparent,#000 60px);mask:linear-gradient(transparent,#000 60px)}
+}
+@media (max-height:480px) and (orientation:landscape){header,header:hover{position:absolute}.hero{padding:96px 0 70px;min-height:0}}
+@media print{.hero-bg,.hshots{display:none}}
+
+/* ===== v42: label Goa Ngeleng ===== */
+.geo{position:absolute;z-index:3;top:128px;right:max(24px,calc((100% - 1180px)/2 + 20px));color:#fff;font-family:Montserrat,"Plus Jakarta Sans",sans-serif;pointer-events:none}
+.geo-card{display:flex;flex-direction:column;align-items:center;padding:5px 15px 6px;border-radius:99px;text-align:center;background:rgba(125,122,116,.62);border:1px solid rgba(255,255,255,.85);-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);box-shadow:0 8px 18px -10px rgba(0,0,0,.55);text-shadow:0 1px 4px rgba(0,0,0,.4)}
+.geo-card strong{font-size:12px;font-weight:800;line-height:1.25;letter-spacing:.01em}
+.geo-card span{font-size:7.7px;font-weight:500;line-height:1.35}
+.geo-line{position:absolute;right:100%;top:50%;width:48px;height:49px;border-top:2px dashed #fff;border-left:2px dashed #fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
+@media (max-width:1139px){.geo{top:100px}.geo-line{width:34px;height:41px}}
+@media (max-width:720px){.geo{top:82px;right:14px}.geo-card{padding:3px 9px 4px}.geo-card strong{font-size:9.4px}.geo-card span{font-size:6.8px}.geo-line{width:22px;height:31px}}
+@media (max-width:340px){.geo-line{display:none}}
+@media (max-height:480px) and (orientation:landscape){.geo{display:none}}
+@media print{.geo{display:none}}
+
+/* ===== v45: transisi navbar halus (blur, warna, teks bergerak bersamaan) ===== */
+header{--nt:.55s cubic-bezier(.4,0,.2,1)}
+header nav{transition:color var(--nt)}
+header nav:before,header.solid nav:before{background:color-mix(in srgb,var(--card) 86%,transparent);border-color:var(--line);box-shadow:0 12px 30px -16px rgba(0,0,0,.4);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);opacity:0;will-change:opacity;transition:opacity var(--nt)}
+header.solid nav:before{opacity:1}
+header .logo{transition:color var(--nt),transform .3s}
+header nav ul,header.solid nav ul{-webkit-backdrop-filter:none;backdrop-filter:none}
+header nav ul{transition:background-color var(--nt),border-color var(--nt)}
+header nav ul a{transition:background-color var(--nt)}
+header nav ul a.act{transition:color var(--nt),background-color var(--nt)}
+header #theme,header #menu,header .navcta{transition:background-color var(--nt),border-color var(--nt),transform .35s}
+header .navcta span{transition:color var(--nt),background-color var(--nt)}
 </style>
 </head>
 <body>
 <a class="skip" href="#profil">Lewati ke konten</a>
 <header><div class="wrap"><nav aria-label="Navigasi utama">
-  <a class="logo" href="#beranda">🌲 <span class="hm">Desa </span>Mulusan</a>
+  <a class="logo" href="#beranda">[[i:tree-pine]]<span class="lt"><span class="hm">Desa </span>Mulusan</span></a>
   <div style="display:flex;align-items:center;min-width:0">
     <ul id="mainnav">
+      <li><a href="#beranda">Beranda</a></li>
       <li><a href="#profil">Profil</a></li>
       <li><a href="#wisata">Wisata</a></li>
       <li><a href="#umkm">UMKM</a></li>
       <li><a href="#galeri">Galeri</a></li>
       <li><a href="#faq">Tanya Jawab</a></li>
+      <li class="m-only"><a href="#kontak">Lokasi</a></li>
     </ul>
-    <button id="theme" aria-label="Ganti tema terang/gelap" aria-pressed="false" title="Ganti tema">🌙</button>
-    <button id="menu" aria-label="Buka menu" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <button id="theme" aria-label="Ganti tema terang/gelap" aria-pressed="false" title="Ganti tema">[[i:moon:i-moon]][[i:sun:i-sun]]</button>
+    <button id="menu" aria-label="Buka menu" aria-expanded="false" aria-controls="mainnav">[[i:menu:i-open]][[i:x:i-close]]</button>
+    <a class="navcta" href="#kontak">Lokasi<span>[[i:arrow-right]]</span></a>
   </div>
 </nav></div></header>
+<script>(function(){var h=document.querySelector("header");function f(){h.classList.toggle("solid",scrollY>(h.classList.contains("solid")?8:32)||!document.querySelector(".hero,.phero"))}addEventListener("scroll",f,{passive:true});document.addEventListener("DOMContentLoaded",f);requestAnimationFrame(f)})()</script>
 
 <main>
-<div class="hero" id="beranda"><svg class="scene" viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false"><defs><path id="bt" d="M0 0C-6-9-18-11-26-4C-20-5-15-1-13 5C-9-1-4-2 0 3C4-2 9-1 13 5C15-1 20-5 26-4C18-11 6-9 0 0Z" fill="#070b1a"/><radialGradient id="gl"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs><circle cx="860" cy="420" r="230" fill="url(#gl)"/><circle cx="860" cy="420" r="78" fill="#ffd98a"/><path d="M0 470L120 420 260 455 420 390 560 440 700 400 860 450 1010 395 1200 440V700H0Z" fill="#3d3f86" opacity=".75"/><path d="M0 540Q90 440 190 520Q280 410 400 530Q520 440 640 540Q760 420 880 520Q1010 430 1200 540V700H0Z" fill="#26306a"/><path d="M480 700Q690 470 900 478Q1100 488 1200 560V700Z" fill="#121a3c"/><ellipse cx="860" cy="562" rx="62" ry="34" fill="#04060d"/><g transform="translate(860 556)"><g class="bat" style="--dx:-420px;--dy:-330px;--s:1.1;--d:0s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-300px;--dy:-420px;--s:0.8;--d:0.5s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-520px;--dy:-230px;--s:0.9;--d:1.1s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-180px;--dy:-300px;--s:1;--d:1.6s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:260px;--dy:-380px;--s:0.9;--d:0.3s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:380px;--dy:-260px;--s:1.05;--d:0.9s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:120px;--dy:-450px;--s:0.7;--d:1.4s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-60px;--dy:-350px;--s:0.85;--d:2.0s"><use href="#bt" class="flap"/></g></g><path d="M0 630Q300 590 600 625T1200 610V700H0Z" fill="#1a4d3a"/><path d="M0 660Q300 630 600 655T1200 645V700H0Z" fill="#23684a"/><path d="M0 686Q300 666 600 683T1200 676V700H0Z" style="fill:var(--bg)"/></svg><div class="wrap">
+<div class="hero" id="beranda"><svg class="scene" viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false"><defs><path id="bt" d="M0 0C-6-9-18-11-26-4C-20-5-15-1-13 5C-9-1-4-2 0 3C4-2 9-1 13 5C15-1 20-5 26-4C18-11 6-9 0 0Z" fill="#070b1a"/><radialGradient id="gl"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs><circle cx="860" cy="420" r="230" fill="url(#gl)"/><circle cx="860" cy="420" r="78" fill="#ffd98a"/><path d="M0 470L120 420 260 455 420 390 560 440 700 400 860 450 1010 395 1200 440V700H0Z" fill="#3d3f86" opacity=".75"/><path d="M0 540Q90 440 190 520Q280 410 400 530Q520 440 640 540Q760 420 880 520Q1010 430 1200 540V700H0Z" fill="#26306a"/><path d="M480 700Q690 470 900 478Q1100 488 1200 560V700Z" fill="#121a3c"/><ellipse cx="860" cy="562" rx="62" ry="34" fill="#04060d"/><g transform="translate(860 556)"><g class="bat" style="--dx:-420px;--dy:-330px;--s:1.1;--d:0s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-300px;--dy:-420px;--s:0.8;--d:0.5s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-520px;--dy:-230px;--s:0.9;--d:1.1s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-180px;--dy:-300px;--s:1;--d:1.6s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:260px;--dy:-380px;--s:0.9;--d:0.3s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:380px;--dy:-260px;--s:1.05;--d:0.9s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:120px;--dy:-450px;--s:0.7;--d:1.4s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-60px;--dy:-350px;--s:0.85;--d:2.0s"><use href="#bt" class="flap"/></g></g><path d="M0 630Q300 590 600 625T1200 610V700H0Z" fill="#1a4d3a"/><path d="M0 660Q300 630 600 655T1200 645V700H0Z" fill="#23684a"/><path d="M0 686Q300 666 600 683T1200 676V700H0Z" style="fill:var(--bg)"/></svg>
+<div class="hero-bg"><img src="img/goa-ngeleng-latar.webp" srcset="img/goa-ngeleng-latar-s.webp 600w, img/goa-ngeleng-latar.webp 1400w" sizes="(max-width:720px) 150vw, 75vw" alt="Mulut Goa Ngeleng di dinding tebing yang tertutup tumbuhan hijau" width="1400" height="1120" fetchpriority="high" decoding="async"></div>
+<div class="geo"><span class="geo-line" aria-hidden="true"></span><div class="geo-card"><strong>Goa Ngeleng</strong><span>Muntuk, Mulusan, Paliyan, Gunungkidul</span></div></div><div class="wrap">
+  <div class="htext">
   <small>Kalurahan Mulusan · Paliyan · Gunungkidul · DIY</small>
   <h1>Desa Wisata<br>Mulusan</h1>
   <p>Sore hari di Goa Ngeleng, kelelawar keluar dari gua. Di sekitarnya ada sawah, batik cap, dan warung warga yang layak dicoba.</p>
-  <div class="btns"><a class="btn p" href="#umkm">Lihat Katalog UMKM</a><a class="btn o" href="#wisata">Jelajahi Wisata</a></div>
+  <div class="btns"><a class="btn p" href="#umkm">[[i:store]]<span>Lihat Katalog UMKM</span></a><a class="btn o" href="#wisata">[[i:compass]]<span>Jelajahi Wisata</span></a></div>
   <div class="hero-facts"><span>Piagam desa wisata Kemenparekraf 2023</span><span id="factUmkm">8 usaha warga di katalog</span><span>Wisata alam, budaya, dan edukasi</span></div>
-  <div class="kknt"><span class="kk-ico" aria-hidden="true">🎓</span><span>Disusun berdasarkan pengalaman mahasiswa KKNT Kelompok 19, Universitas Duta Bangsa Surakarta, 2026</span></div>
+  <div class="kknt"><span class="kk-ico" aria-hidden="true">[[i:graduation-cap]]</span><span>Disusun berdasarkan pengalaman mahasiswa KKNT Kelompok 19, Universitas Duta Bangsa Surakarta, 2026</span></div>
+  </div>
+  <!-- Ganti placeholder: taruh <img src="img/nama.webp" alt="..."> di dalam <figure class="shot"> -->
+  <div class="hshots" role="group" aria-label="Cuplikan foto desa">
+    <figure class="shot big"><span class="ph-ic" aria-hidden="true">[[i:camera]]</span><figcaption>Foto 1</figcaption></figure>
+    <figure class="shot"><span class="ph-ic" aria-hidden="true">[[i:camera]]</span><figcaption>Foto 2</figcaption></figure>
+    <figure class="shot"><span class="ph-ic" aria-hidden="true">[[i:camera]]</span><figcaption>Foto 3</figcaption></figure>
+  </div>
   <a class="cue" href="#profil" aria-label="Gulir ke bawah"><span></span></a>
 </div></div>
 
@@ -448,7 +560,7 @@ footer a:hover{background-size:100% 2px}
   <h2>Katalog UMKM</h2>
   <p class="lead">Jenis usaha yang dijalankan warga Mulusan: kerajinan, kuliner, pertanian, dan perikanan. Gunakan pencarian atau pilih kategori.</p>
   <div class="tools">
-    <input id="q" type="search" placeholder="Cari produk atau usaha…" aria-label="Cari">
+    <label class="sf">[[i:search]]<input id="q" type="search" placeholder="Cari produk atau usaha…" aria-label="Cari"></label>
     <div class="chips" id="chips"></div>
   </div>
   <p id="count" aria-live="polite"></p>
@@ -467,12 +579,16 @@ footer a:hover{background-size:100% 2px}
     <figure class="sl" style="--u:url(img/goa-ngeleng-dinding.jpg)" role="button" tabindex="0" data-zoom="img/goa-ngeleng-dinding.jpg" data-cap="Dinding batu kapur doline"><img src="img/goa-ngeleng-dinding.jpg" alt="Dinding batu kapur di sekitar cekungan Goa Ngeleng dengan tanaman merambat" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Dinding batu kapur doline</figcaption></figure>
     <figure class="sl" style="--u:url(img/goa-ngeleng-tepi.jpg)" role="button" tabindex="0" data-zoom="img/goa-ngeleng-tepi.jpg" data-cap="Tepi cekungan Goa Ngeleng"><img src="img/goa-ngeleng-tepi.jpg" alt="Tepi cekungan Goa Ngeleng dengan batu kapur dan tanah merah" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Tepi cekungan Goa Ngeleng</figcaption></figure>
     <figure class="sl" style="--u:url(img/batik-tulus.jpg)" role="button" tabindex="0" data-zoom="img/batik-tulus.jpg" data-cap="Batik Tulus"><img src="img/batik-tulus.jpg" alt="Batik cap Batik Tulus" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Batik Tulus</figcaption></figure>
-    <figure class="sl" style="--u:url(img/kayu-ukir-ukiran.jpg)" role="button" tabindex="0" data-zoom="img/kayu-ukir-ukiran.jpg" data-cap="Ukiran kayu jati"><img src="img/kayu-ukir-ukiran.jpg" alt="Balok kayu jati dengan ukiran motif bunga dan sulur" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Ukiran kayu jati</figcaption></figure>
+    <figure class="sl" style="--u:url(img/kayu-ukir-ukiran.jpg)" role="button" tabindex="0" data-zoom="img/kayu-ukir-ukiran.jpg" data-cap="Ukiran kayu jati"><img src="img/kayu-ukir-ukiran.jpg" alt="Papan dan balok kayu jati dengan pola gambar dan ukiran motif bunga" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Ukiran kayu jati</figcaption></figure>
     <figure class="sl" style="--u:url(img/kayu-ukir-pengukir.jpg)" role="button" tabindex="0" data-zoom="img/kayu-ukir-pengukir.jpg" data-cap="Mengukir balok kayu"><img src="img/kayu-ukir-pengukir.jpg" alt="Pengukir mengerjakan balok kayu bermotif di bengkel ukir" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Mengukir balok kayu</figcaption></figure>
     <figure class="sl" style="--u:url(img/kayu-ukir-bengkel.jpg)" role="button" tabindex="0" data-zoom="img/kayu-ukir-bengkel.jpg" data-cap="Bengkel ukir kayu"><img src="img/kayu-ukir-bengkel.jpg" alt="Bengkel ukir kayu dengan balok jati dan pola ukir di dinding" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Bengkel ukir kayu</figcaption></figure>
     <figure class="sl" style="--u:url(img/kayu-ukir-pola.jpg)" role="button" tabindex="0" data-zoom="img/kayu-ukir-pola.jpg" data-cap="Pola ukir dari karton"><img src="img/kayu-ukir-pola.jpg" alt="Pola ukiran dari karton yang digantung di dinding bengkel" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Pola ukir dari karton</figcaption></figure>
     <figure class="sl" style="--u:url(img/kayu-ukir-pola-dinding.jpg)" role="button" tabindex="0" data-zoom="img/kayu-ukir-pola-dinding.jpg" data-cap="Pola ukir di dinding"><img src="img/kayu-ukir-pola-dinding.jpg" alt="Deretan pola ukiran karton di dinding dekat pintu kayu" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Pola ukir di dinding</figcaption></figure>
-    <figure class="sl" style="--u:url(img/kayu-ukir-rangka.jpg)" role="button" tabindex="0" data-zoom="img/kayu-ukir-rangka.jpg" data-cap="Rangka kayu jati"><img src="img/kayu-ukir-rangka.jpg" alt="Rangka kayu jati bersambungan pasak, bahan rumah joglo" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Rangka kayu jati</figcaption></figure>
+    <figure class="sl" style="--u:url(img/kayu-ukir-rangka.jpg)" role="button" tabindex="0" data-zoom="img/kayu-ukir-rangka.jpg" data-cap="Rangka kayu jati"><img src="img/kayu-ukir-rangka.jpg" alt="Rangka kayu jati dengan sambungan pasak dan ukiran" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Rangka kayu jati</figcaption></figure>
+    <figure class="sl" style="--u:url(img/joglo-rumah.jpg)" role="button" tabindex="0" data-zoom="img/joglo-rumah.jpg" data-cap="Joglo di Sawong Joglo"><img src="img/joglo-rumah.jpg" alt="Rumah joglo berangka kayu jati dengan atap genting bertingkat" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Joglo di Sawong Joglo</figcaption></figure>
+    <figure class="sl" style="--u:url(img/joglo-tiang.jpg)" role="button" tabindex="0" data-zoom="img/joglo-tiang.jpg" data-cap="Tiang dan balok jati"><img src="img/joglo-tiang.jpg" alt="Tiang kayu jati berukir di atas umpak batu dengan tumpukan balok dan ukiran" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Tiang dan balok jati</figcaption></figure>
+    <figure class="sl" style="--u:url(img/joglo-bengkel.jpg)" role="button" tabindex="0" data-zoom="img/joglo-bengkel.jpg" data-cap="Bengkel kayu joglo"><img src="img/joglo-bengkel.jpg" alt="Bengkel beratap seng dengan tiang dan rangka kayu tua" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Bengkel kayu joglo</figcaption></figure>
+    <figure class="sl" style="--u:url(img/joglo-kayu.jpg)" role="button" tabindex="0" data-zoom="img/joglo-kayu.jpg" data-cap="Rangka joglo dirakit"><img src="img/joglo-kayu.jpg" alt="Balok jati besar disusun di tanah untuk dirakit menjadi rangka rumah" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Rangka joglo dirakit</figcaption></figure>
     <figure class="sl" style="--u:url(img/bawang-merah-kartu.jpg)" role="button" tabindex="0" data-zoom="img/bawang-merah-penuh.jpg" data-cap="Lahan Bawang Merah"><img src="img/bawang-merah-kartu.jpg" alt="Petani menyiram lahan bawang merah" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Lahan Bawang Merah</figcaption></figure>
     <figure class="sl" style="--u:url(img/bakso-pak-man-spanduk.jpg)" role="button" tabindex="0" data-zoom="img/bakso-pak-man-spanduk.jpg" data-cap="Warung Bakso Beranak Pak Man"><img src="img/bakso-pak-man-spanduk.jpg" alt="Spanduk menu dan jendela warung Bakso Beranak Pak Man" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Warung Bakso Beranak Pak Man</figcaption></figure>
     <figure class="sl" role="button" tabindex="0" data-zoom="img/bakso-pak-man-warung.jpg" data-cap="Warung Bakso Beranak Pak Man dari depan" style="--u:url(img/bakso-pak-man-warung.jpg)"><img src="img/bakso-pak-man-warung.jpg" alt="Tampak depan warung Bakso Beranak Pak Man dengan spanduk menu" loading="lazy" decoding="async" draggable="false" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Warung Bakso Beranak Pak Man dari depan</figcaption></figure>
@@ -482,11 +598,12 @@ footer a:hover{background-size:100% 2px}
     <figure class="sl" style="--u:url(img/bakso-pak-man-meja.jpg)" role="button" tabindex="0" data-zoom="img/bakso-pak-man-meja.jpg" data-cap="Meja saji bakso"><img src="img/bakso-pak-man-meja.jpg" alt="Meja saji dan mangkuk di warung bakso" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Meja saji bakso</figcaption></figure>
     <figure class="sl" style="--u:url(img/bakso-bakar-ika-menu.jpg)" role="button" tabindex="0" data-zoom="img/bakso-bakar-ika-menu.jpg" data-cap="Menu Bakso Bakar Ika"><img src="img/bakso-bakar-ika-menu.jpg" alt="Poster menu Bakso Bakar Ika dengan alamat dan nomor WhatsApp" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Menu Bakso Bakar Ika</figcaption></figure>
     <figure class="sl" style="--u:url(img/bakso-bakar-ika-etalase.jpg)" role="button" tabindex="0" data-zoom="img/bakso-bakar-ika-etalase.jpg" data-cap="Etalase Bakso Bakar Ika"><img src="img/bakso-bakar-ika-etalase.jpg" alt="Etalase kaca berisi sosis, tahu bakso, dan bakso tusuk Rp1.000" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Etalase Bakso Bakar Ika</figcaption></figure>
+    <figure class="sl" style="--u:url(img/bakso-bakar-ika-lapak.jpg)" role="button" tabindex="0" data-zoom="img/bakso-bakar-ika-lapak.jpg" data-cap="Lapak Bakso Bakar Ika"><img src="img/bakso-bakar-ika-lapak.jpg" alt="Lapak Bakso Bakar Ika dengan spanduk menu dan etalase" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Lapak Bakso Bakar Ika</figcaption></figure>
     <figure class="sl" style="--u:url(img/bakso-bakar-ika-bakaran.jpg)" role="button" tabindex="0" data-zoom="img/bakso-bakar-ika-bakaran.jpg" data-cap="Dibakar di atas arang"><img src="img/bakso-bakar-ika-bakaran.jpg" alt="Sosis dan bakso dibakar di atas arang" loading="lazy" draggable="false" decoding="async" onerror="var f=this.closest('figure');if(f)f.remove()"><figcaption>Dibakar di atas arang</figcaption></figure>
     </div>
-    <button type="button" class="snav sp" id="sprev" aria-label="Foto sebelumnya">‹</button>
-    <button type="button" class="snav sn" id="snext" aria-label="Foto berikutnya">›</button>
-    <div class="smeta"><span id="scnt" aria-live="polite"></span><div class="sbar"><i id="sfill"></i></div><span class="shint">Geser →</span></div>
+    <button type="button" class="snav sp" id="sprev" aria-label="Foto sebelumnya">[[i:chevron-left]]</button>
+    <button type="button" class="snav sn" id="snext" aria-label="Foto berikutnya">[[i:chevron-right]]</button>
+    <div class="smeta"><span id="scnt" aria-live="polite"></span><div class="sbar"><i id="sfill"></i></div><span class="shint">Geser [[i:arrow-right]]</span></div>
   </div>
 </div></section>
 
@@ -515,9 +632,9 @@ footer a:hover{background-size:100% 2px}
     <div class="box"><h3>Peta</h3>
       <iframe class="mapbox" title="Peta Kalurahan Mulusan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Mulusan+Paliyan+Gunungkidul&output=embed"></iframe>
       <div class="btnrow">
-      <a class="btn p" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mulusan+Paliyan+Gunungkidul">Buka di Google Maps</a>
-      <a class="btn p" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Mulusan+Paliyan+Gunungkidul">Petunjuk arah</a>
-      <button class="btn p share" id="share" type="button" style="margin-top:0">Bagikan situs</button>
+      <a class="btn p" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mulusan+Paliyan+Gunungkidul">[[i:map]]<span>Buka di Google Maps</span></a>
+      <a class="btn p" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Mulusan+Paliyan+Gunungkidul">[[i:navigation]]<span>Petunjuk arah</span></a>
+      <button class="btn p share" id="share" type="button" style="margin-top:0">[[i:share-2]]<span>Bagikan situs</span></button>
       </div>
     </div>
   </div>
@@ -525,8 +642,8 @@ footer a:hover{background-size:100% 2px}
 </main>
 
 <footer><div class="wrap">© 2026 Desa Wisata Mulusan · Disusun berdasarkan pengalaman mahasiswa KKNT Kelompok 19, Universitas Duta Bangsa Surakarta, 2026<br><a href="#beranda">Kembali ke atas</a></div></footer>
-<dialog id="lb" aria-label="Foto diperbesar"><figure style="margin:0"><img alt=""><figcaption><span><b id="lbt"></b><i class="cnt" id="lbc" style="font-style:normal"></i></span><div class="lbn"><button type="button" id="lbp" aria-label="Foto sebelumnya">‹</button><button type="button" id="lbn" aria-label="Foto berikutnya">›</button><button type="button" id="lbx">Tutup ✕</button></div></figcaption></figure></dialog>
-<button id="top" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
+<dialog id="lb" aria-label="Foto diperbesar"><figure style="margin:0"><img alt=""><figcaption><span><b id="lbt"></b><i class="cnt" id="lbc" style="font-style:normal"></i></span><div class="lbn"><button type="button" id="lbp" aria-label="Foto sebelumnya">[[i:chevron-left]]</button><button type="button" id="lbn" aria-label="Foto berikutnya">[[i:chevron-right]]</button><button type="button" id="lbx"><span>Tutup</span>[[i:x]]</button></div></figcaption></figure></dialog>
+<button id="top" aria-label="Kembali ke atas" title="Kembali ke atas">[[i:arrow-up]]</button>
 
 <script>
 function imgFail(i){var f=i.getAttribute("data-fb");if(f&&!i.dataset.t){i.dataset.t=1;i.src=f}else i.remove()}
@@ -534,14 +651,14 @@ function imgFail(i){var f=i.getAttribute("data-fb");if(f&&!i.dataset.t){i.datase
 var TANDA = true; // true = tampilkan tanda "perlu verifikasi"; ubah ke false kalau data sudah beres
 var WA_ADMIN = ""; // opsional: nomor WA admin desa (format 62..., tanpa + atau 0). Kosong = tombol WA disembunyikan
 var UMKM = [
-  {n:"Sawung Joglo",     img:"img/sawung-joglo.svg", c:"Kerajinan", e:"🏠", g:["#8a5a2b","#d9a566"], d:"Pengrajin rumah Jawa (joglo). Menjual produk ke Bali dan Sulawesi melalui media sosial dan sudah memakai pembayaran QRIS.", k:"vl", kn:"Klaim penjualan ke Bali/Sulawesi dan QRIS belum terverifikasi. Pemilik dan lokasi belum ditemukan.", wa:""},
-  {n:"Batik Tulus", img:"img/batik-tulus.jpg", c:"Kerajinan", e:"👘", g:["#2b4a8a","#8aa8d9"], d:"Kelompok IKM batik cap colet dari ibu-ibu PKK, dibentuk dengan dukungan dana desa dan beranggotakan sekitar 20 warga. Ikon motifnya kembang turi (Turi Mulusan). Satu kain dikerjakan sekitar dua hari, harga mulai kurang lebih Rp110.000. Pemesanan lewat Instagram. Juara 1 Lomba Kelompok Usaha Wanita Go Digital (TPAKD DIY) tahun 2023.", k:"v", kn:"Tahun berdiri berbeda antar sumber (2019 atau 2020). Harga belum terverifikasi. Instagram berasal dari wawancara ketua kelompok di media (sekitar 2021), jadi perlu dikonfirmasi masih aktif.", wa:"", ig:"batik_tulus20", a:"Padukuhan Watugilang A"},
-  {n:"Kayu Ukir Pak Sumarno", img:"img/kayu-ukir-kartu.jpg", full:"img/kayu-ukir-ukiran.jpg", alt:"Balok kayu jati dengan ukiran motif bunga dan pola gambar", c:"Kerajinan", e:"🪵", g:["#6b4423","#c9955c"], d:"Usaha ukir kayu milik Pak Sumarno, pengukir yang menekuninya sejak 2006. Melayani pesanan custom untuk rumah adat klasik (limasan, joglo, gebyok) dan aksesoris rumah lawas, termasuk jasa pembuatan joglo. Bahan kayu campuran, seperti jati, menyesuaikan pesanan. Usaha sudah memiliki NPWP.", k:"v", kn:"Nomor WhatsApp (boleh dipublikasikan) dan lokasi usaha belum dicatat. Foto bengkel diambil saat kunjungan KKN. Harga Rp50.000–300.000 berlaku untuk ukiran, bukan untuk joglo.", h:"ukiran Rp50.000–300.000 (custom)", wa:""},
-  {n:"Katering",         img:"img/katering.svg", c:"Kuliner",   e:"🍱", g:["#b4572b","#f0a98a"], d:"Usaha katering warga Mulusan.", k:"vl", kn:"Belum ada sumber. Nama usaha dan pemilik belum jelas.", wa:""},
-  {n:"Bakso Beranak Pak Man", img:"img/bakso-beranak-pak-man.jpg", alt:"Warung Bakso Beranak Pak Man di Padukuhan Kenteng, Mulusan", c:"Kuliner", e:"🍜", g:["#a83a3a","#e9a0a0"], d:"Warung bakso keluarga yang berdiri sejak 1983 dan pernah berjualan di Gamping, Yogyakarta (1993–1997) sebelum menetap di Mulusan. Menu andalannya bakso beranak dan mi ayam spesial; tersedia juga bakso biasa dan bakso urat, serta pesanan partai besar maupun kecil. Dikelola bersama keluarga dan buka setiap hari pukul 10.00–22.00. Dikenal luas berkat konten TikTok dan menjadi tujuan kuliner bagi pengunjung.", a:"Padukuhan Kenteng, RT 09/RW 02", m:"https://maps.app.goo.gl/vmbZYS9FunYMzEmg6", wa:"6287738802529"},
-  {n:"Bakso Bakar Ika", img:"img/bakso-bakar-ika-bakaran.jpg", alt:"Sosis dan bakso dibakar di atas arang di lapak Bakso Bakar Ika", c:"Kuliner", e:"🍢", g:["#c0392b","#f2b134"], d:"Lapak jajanan bakar milik Bu Ika. Menunya tempura, bakso bakar, tahu bakso bakar, sosis, dan bakso bakar isi keju; bilor dan pisang cokelat hanya sore hari. Buka setiap hari pukul 10.00–22.00 dan terjual sekitar 150 tusuk per hari. Pelanggan sering kembali karena rasanya konsisten.", h:"camilan mulai Rp1.000/tusuk, Pop Ice Rp3.000–5.000", a:"Padukuhan Kenteng", m:"https://maps.app.goo.gl/8pnD44fXZoXnXSGQ7", wa:"6285955112146"},
-  {n:"Perikanan",        img:"img/perikanan.svg", c:"Pertanian & Perikanan", e:"🐟", g:["#2b7a8a","#8ad0d9"], d:"Usaha perikanan warga Mulusan.", k:"vl", kn:"Belum ada sumber. Jenis usaha (lele, nila, dll.) dan pemilik belum jelas.", m:"https://www.google.com/maps/search/?api=1&query=-8.005500,110.543389", wa:""},
-  {n:"Bawang Merah",     img:"img/bawang-merah-kartu.jpg", full:"img/bawang-merah-penuh.jpg", alt:"Petani menyiram lahan bawang merah di Mulusan", c:"Pertanian & Perikanan", e:"🧅", g:["#8a2b5a","#d98ab5"], d:"Petani muda mulai mengembangkan bawang merah.", m:"https://www.google.com/maps/search/?api=1&query=-8.003083,110.542667", wa:""}
+  {n:"Sawong Joglo",     img:"img/joglo-rumah.jpg", full:"img/joglo-rumah.jpg", alt:"Rumah joglo berangka kayu jati dengan atap genting di halaman usaha Sawong Joglo", c:"Kerajinan", g:["#8a5a2b","#d9a566"], d:"Usaha rumah Jawa milik Pak Supri yang berdiri sekitar 7 tahun. Membuat joglo, limasan, rumah kampung, kandang, dan gazebo. Pembeli sebaiknya datang langsung ke lokasi karena jenis kayu tiap bangunan berbeda dan bisa dipilih sendiri. Lama pengerjaan tergantung tukang dan bahan. Pesanan paling sering datang dari Malang, Bekasi, dan Bogor. Pembayaran lewat transfer atau tunai. Pemasaran lewat TikTok (@sawongjoglo) dan Instagram (@sawongjoglo_). Menurut Pak Supri, joglo dan limasan punya ukuran ideal antara luas bangunan dan tiang agar kuat.", k:"v", kn:"Data dari wawancara dengan Pak Supri. Ejaan nama mengikuti akun TikTok (@sawongjoglo); di catatan wawancara tertulis \"Srawung\"/\"Sawung\", perlu dipastikan dengan Pak Supri. Alamat usaha belum dicatat. Foto diambil saat kunjungan KKN (wajah pekerja dikaburkan).", h:"gazebo Rp8 juta, kandang Rp15 juta, joglo Rp100–200 juta", tt:"sawongjoglo", ig:"sawongjoglo_", wa:"6287838989571"},
+  {n:"Batik Tulus", img:"img/batik-tulus.jpg", c:"Kerajinan", g:["#2b4a8a","#8aa8d9"], d:"Kelompok IKM batik cap colet dari ibu-ibu PKK, dibentuk dengan dukungan dana desa dan beranggotakan sekitar 20 warga. Ikon motifnya kembang turi (Turi Mulusan). Satu kain dikerjakan sekitar dua hari, harga mulai kurang lebih Rp110.000. Pemesanan lewat Instagram. Juara 1 Lomba Kelompok Usaha Wanita Go Digital (TPAKD DIY) tahun 2023.", k:"v", kn:"Tahun berdiri berbeda antar sumber (2019 atau 2020). Harga belum terverifikasi. Instagram berasal dari wawancara ketua kelompok di media (sekitar 2021), jadi perlu dikonfirmasi masih aktif.", m:"https://share.google/l8iMotkwQMc13LQ5v", wa:"", ig:"batik_tulus20", a:"Padukuhan Watugilang A"},
+  {n:"Kayu Ukir Pak Sumarno", img:"img/kayu-ukir-kartu.jpg", full:"img/kayu-ukir-bengkel.jpg", alt:"Bengkel ukir kayu dengan balok jati dan ukiran terpajang di dinding", c:"Kerajinan", g:["#6b4423","#c9955c"], d:"Usaha ukir kayu milik Pak Sumarno, pengukir yang menekuninya sejak 2006. Melayani pesanan custom untuk rumah adat klasik (limasan, joglo, gebyok) dan aksesoris rumah lawas, termasuk jasa pembuatan joglo. Bahan kayu campuran, seperti jati, menyesuaikan pesanan. Usaha sudah memiliki NPWP.", k:"v", kn:"Titik peta tercatat sebagai \"Ukir Abadi\" di Google Maps, nama usahanya perlu dicocokkan dengan Pak Sumarno. Foto bengkel diambil saat kunjungan KKN. Harga Rp50.000–300.000 berlaku untuk ukiran, bukan untuk joglo.", h:"ukiran Rp50.000–300.000 (custom)", m:"https://maps.app.goo.gl/NipiRX8sWr4hZs9r6", wa:"6281994667815"},
+  {n:"Katering Mas Andre", img:"img/katering.svg", alt:"Ilustrasi katering", c:"Kuliner", g:["#b4572b","#f0a98a"], d:"Usaha katering milik Mas Andre yang berjalan sejak 2016 (hampir 10 tahun), dengan dapur produksi di basecamp belakang rumah. Menu beragam dan bisa disesuaikan permintaan klien; yang paling sering dipesan ayam goreng kremes dan ayam bakar. Memasak dengan kayu bakar untuk menu tradisional dan kompor untuk menu lainnya, memakai bahan segar. Minimal pesan 25 paket (wilayah Gunungkidul lebih fleksibel). Bisa antar ke tempat jauh, pernah sampai PT Sritex, dengan minimal sekitar 100–150 porsi. Sudah bersertifikat halal.", h:"Rp15.000–35.000 per porsi", m:"https://maps.app.goo.gl/qdBjhba5UwWBwnwR6", wa:"6281906840872"},
+  {n:"Bakso Beranak Pak Man", img:"img/bakso-beranak-pak-man.jpg", alt:"Warung Bakso Beranak Pak Man di Padukuhan Kenteng, Mulusan", c:"Kuliner", g:["#a83a3a","#e9a0a0"], d:"Warung bakso keluarga yang berdiri sejak 1983 dan pernah berjualan di Gamping, Yogyakarta (1993–1997) sebelum menetap di Mulusan. Menu andalannya bakso beranak dan mi ayam spesial; tersedia juga bakso biasa dan bakso urat, serta pesanan partai besar maupun kecil. Dikelola bersama keluarga dan buka setiap hari pukul 10.00–22.00. Dikenal luas berkat konten TikTok dan menjadi tujuan kuliner bagi pengunjung.", a:"Padukuhan Kenteng, RT 09/RW 02", m:"https://maps.app.goo.gl/vmbZYS9FunYMzEmg6", wa:"6287738802529"},
+  {n:"Bakso Bakar Ika", img:"img/bakso-bakar-ika-lapak.jpg", alt:"Lapak Bakso Bakar Ika dengan spanduk menu dan etalase", c:"Kuliner", g:["#c0392b","#f2b134"], d:"Lapak jajanan bakar milik Bu Ika. Menunya tempura, bakso bakar, tahu bakso bakar, sosis, dan bakso bakar isi keju; bilor dan pisang cokelat hanya sore hari. Buka setiap hari pukul 10.00–22.00 dan terjual sekitar 150 tusuk per hari. Pelanggan sering kembali karena rasanya konsisten.", h:"camilan mulai Rp1.000/tusuk, Pop Ice Rp3.000–5.000", a:"Padukuhan Kenteng", m:"https://maps.app.goo.gl/8pnD44fXZoXnXSGQ7", wa:"6285955112146"},
+  {n:"Perikanan",        img:"img/perikanan.svg", c:"Pertanian & Perikanan", g:["#2b7a8a","#8ad0d9"], d:"Usaha perikanan warga Mulusan.", k:"vl", kn:"Belum ada sumber. Jenis usaha (lele, nila, dll.) dan pemilik belum jelas.", m:"https://www.google.com/maps/search/?api=1&query=-8.005500,110.543389", wa:""},
+  {n:"Bawang Merah",     img:"img/bawang-merah-kartu.jpg", full:"img/bawang-merah-penuh.jpg", alt:"Petani menyiram lahan bawang merah di Mulusan", c:"Pertanian & Perikanan", g:["#8a2b5a","#d98ab5"], d:"Petani muda mulai mengembangkan bawang merah. Pak Arif Amirudin menanamnya sekitar 2 tahun sebagai pekerjaan sampingan. Di awal sempat rugi karena kurang pengetahuan. Musim paling cocok adalah kemarau; panen sekitar 50–60 hari setelah tanam sehingga bisa sampai 4 kali panen. Bibit dibeli berupa umbi dan harganya lebih mahal daripada hasil panen. Kedelai ditanam untuk menyuburkan tanah. Hasil dijual dengan sistem tebas. Harga biasanya murah pada Agustus–September dan naik tinggi menjelang Idul Adha.", m:"https://www.google.com/maps/search/?api=1&query=-8.003083,110.542667", wa:""}
 ];
 /* Opsional per usaha: m:"alamat atau tautan Google Maps" (tombol Lokasi), h:"Rp20.000" (harga), a:"Padukuhan ..." (lokasi), wa:"62...", ig:"akun" */
 /* ========================= */
@@ -565,7 +682,7 @@ function render(){
   list.innerHTML = items.map(function(u){
     var zoom = isPhoto(u.img) ? ' role="button" tabindex="0" data-zoom="'+esc(u.full||u.img)+'" data-cap="'+esc(u.n)+'"' : '';
     var wa = (u.wa||WA_ADMIN) ? '<a class="wa" target="_blank" rel="noopener" href="'+waLink(u.wa,"Halo, saya tertarik dengan "+u.n+" dari katalog UMKM Desa Mulusan.")+'">WhatsApp</a>' : '';
-    var loc = u.m ? '<a class="loc" target="_blank" rel="noopener" href="'+(/^https?:/.test(u.m)?esc(u.m):'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(u.m))+'">📍 Lokasi</a>' : '';
+    var loc = u.m ? '<a class="loc" target="_blank" rel="noopener" href="'+(/^https?:/.test(u.m)?esc(u.m):'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(u.m))+'">Lokasi</a>' : '';
     var kk = (u.k||"") + (u.img && !isPhoto(u.img) ? "i" : "");
     var marks = kk ? '<div class="mks">'+(kk.indexOf("v")>-1?'<span class="mk v">Perlu verifikasi</span>':'')+(kk.indexOf("l")>-1?'<span class="mk l">Lokasi sulit dicari</span>':'')+(kk.indexOf("i")>-1?'<span class="mk i">Ilustrasi sementara</span>':'')+'</div>'+(u.kn?'<p class="mkn">'+esc(u.kn)+'</p>':'') : '';
     var ig = u.ig ? '<a class="ig" target="_blank" rel="noopener" href="https://www.instagram.com/'+esc(u.ig)+'/">Instagram</a>' : '';
@@ -593,7 +710,6 @@ var themeBtn = document.getElementById("theme");
 function setTheme(t){
   root.setAttribute("data-theme", t);
   themeBtn.setAttribute("aria-pressed", t==="dark");
-  themeBtn.textContent = t==="dark" ? "☀️" : "🌙";
   try{localStorage.setItem("theme", t)}catch(e){}
 }
 try{var saved = localStorage.getItem("theme"); if(saved) setTheme(saved);}catch(e){}
@@ -607,7 +723,7 @@ renderChips(); render();
 document.getElementById("share").addEventListener("click", function(){
   var d = {title:document.title, text:"Desa Wisata Mulusan, Paliyan, Gunungkidul", url:location.href.split("#")[0]};
   if(navigator.share){ navigator.share(d).catch(function(){}); }
-  else if(navigator.clipboard){ navigator.clipboard.writeText(d.url).then(function(){ var b=document.getElementById("share"); b.textContent="Tautan disalin ✓"; setTimeout(function(){b.textContent="Bagikan situs"},2000); }).catch(function(){ prompt("Salin tautan:", d.url); }); }
+  else if(navigator.clipboard){ navigator.clipboard.writeText(d.url).then(function(){ var b=document.getElementById("share"), o=b.innerHTML; b.innerHTML='[[i:check]]<span>Tautan disalin</span>'; setTimeout(function(){b.innerHTML=o},2000); }).catch(function(){ prompt("Salin tautan:", d.url); }); }
   else { prompt("Salin tautan:", d.url); }
 });
 
@@ -677,8 +793,8 @@ var RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
 if(RM)return;
 var h=document.querySelector(".hero");
 if(h){var L=document.createElement("div");L.className="leaves";L.setAttribute("aria-hidden","true");
- var em=["🍃","🌿","🍂"];
- for(var i=0;i<14;i++){var e=document.createElement("i");e.textContent=em[i%3];e.style.left=(Math.random()*96)+"%";e.style.fontSize=(12+Math.random()*14)+"px";e.style.animationDuration=(9+Math.random()*9)+"s";e.style.animationDelay=(-Math.random()*14)+"s";L.appendChild(e)}
+ var em=['[[i:leaf]]','[[i:sprout]]','[[i:leaf]]'];
+ for(var i=0;i<14;i++){var e=document.createElement("i");e.innerHTML=em[i%3];e.style.left=(Math.random()*96)+"%";e.style.fontSize=(12+Math.random()*14)+"px";e.style.animationDuration=(9+Math.random()*9)+"s";e.style.animationDelay=(-Math.random()*14)+"s";L.appendChild(e)}
  h.insertBefore(L,h.firstChild);if(getComputedStyle(h).position==="static")h.style.position="relative"}
 document.addEventListener("pointerdown",function(e){var b=e.target.closest&&e.target.closest(".btn");if(!b)return;var r=b.getBoundingClientRect(),d=Math.max(r.width,r.height),s=document.createElement("span");s.className="ripple";s.style.cssText="width:"+d+"px;height:"+d+"px;left:"+(e.clientX-r.left-d/2)+"px;top:"+(e.clientY-r.top-d/2)+"px";b.appendChild(s);setTimeout(function(){s.remove()},650)});
 [].forEach.call(document.querySelectorAll(".stat"),function(el,i){el.style.setProperty("--i",i)});
@@ -691,16 +807,16 @@ lb.addEventListener("click", function(e){ if(e.target===lb) lb.close(); });
 
 /* menu mobile */
 var menuBtn = document.getElementById("menu"), mainNav = document.getElementById("mainnav");
-function setMenu(o){ mainNav.classList.toggle("open", o); menuBtn.setAttribute("aria-expanded", o); menuBtn.textContent = o ? "✕" : "☰"; menuBtn.setAttribute("aria-label", o ? "Tutup menu" : "Buka menu"); }
+function setMenu(o){ mainNav.classList.toggle("open", o); menuBtn.setAttribute("aria-expanded", o); menuBtn.setAttribute("aria-label", o ? "Tutup menu" : "Buka menu"); }
 menuBtn.addEventListener("click", function(){ setMenu(!mainNav.classList.contains("open")); });
 mainNav.addEventListener("click", function(e){ if(e.target.closest("a")) setMenu(false); });
 document.addEventListener("keydown", function(e){ if(e.key==="Escape" && mainNav.classList.contains("open")){ setMenu(false); menuBtn.focus(); } });
 document.addEventListener("click", function(e){ if(mainNav.classList.contains("open") && !e.target.closest("header")) setMenu(false); });
-window.addEventListener("resize", function(){ if(window.innerWidth>720) setMenu(false); });
+window.addEventListener("resize", function(){ if(window.innerWidth>960) setMenu(false); });
 
 /* nav aktif, tombol ke atas, animasi muncul */
 var navLinks = document.querySelectorAll("nav ul a");
-var secs = ["profil","wisata","umkm","galeri","faq","kontak"].map(function(id){return document.getElementById(id)});
+var secs = ["beranda","profil","wisata","umkm","galeri","faq","kontak"].map(function(id){return document.getElementById(id)});
 var topBtn = document.getElementById("top");
 function onScroll(){
   var y = window.scrollY + 120, cur = "";

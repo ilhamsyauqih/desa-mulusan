@@ -1,3 +1,27 @@
+VERSI v47: konten disinkronkan dengan perubahan teman (web_kkn_desa_mulusan, v44): Sawong Joglo (nama, deskripsi, harga, WhatsApp, Instagram, 4 foto joglo), Katering Mas Andre, Kayu Ukir Pak Sumarno (foto diganti, Maps, WhatsApp), Batik Tulus (tautan Maps), Bakso Bakar Ika (foto lapak), Bawang Merah (deskripsi). Tampilan dan kode tidak diubah. Tautan TikTok Sawong Joglo (@sawongjoglo) belum ditampilkan sebagai tombol karena versi ini belum punya tombol TikTok.
+
+VERSI v46: posisi gulir menu navbar dan penanda menu aktif diperbaiki.
+
+VERSI v45: transisi latar navbar saat digulir dibuat halus (blur dan warna memudar bersamaan).
+
+VERSI v44: label Goa Ngeleng diperkecil 15% lagi, judul tidak lagi huruf kapital semua.
+
+VERSI v43: label Goa Ngeleng diperkecil sekitar 50%.
+
+VERSI v42: foto background hero diganti dan ditambah label Goa Ngeleng di kanan atas (kelas .geo).
+
+VERSI v40: hero beranda memakai foto tebing Goa Ngeleng dengan gradasi hijau, navbar melayang, dan 3 placeholder foto (ganti di _tools/index.src.html, lalu jalankan python3 _tools/build.py).
+
+VERSI v39b: garis tipis di sambungan foto dan gradasi kartu (saat hover dan di HP) diperbaiki.
+VERSI v39 (16 Desember 2026)
+Perubahan v39: chips di atas judul kartu (kategori + tanda verifikasi) kini kaca bening blur (liquid glass) dan menumpang di atas foto. Tombol Lokasi, WhatsApp, Instagram, dan Lihat detail memakai liquid glass hijau (di halaman detail: tombol ringkasan). Semua ikon emoji/simbol diganti Lucide (SVG inline, tanpa permintaan jaringan): logo, tema terang/gelap, menu, hero, kolom cari, slider, lightbox, FAQ, tombol ke atas, daun jatuh, favicon. Instagram memakai ikon camera karena Lucide tidak menyediakan logo merek. Ikon ada di _tools/lucide; tambahkan ikon baru dengan menyalin SVG-nya ke folder itu lalu tulis [[i:nama-ikon]] di _tools/index.src.html atau ic("nama-ikon") di build.py. Bangun ulang: python3 _tools/build.py.
+
+VERSI v38 (16 Desember 2026)
+Perubahan v38: kartu Wisata dan UMKM memakai foto di bagian atas (tidak lagi ter-zoom) dengan panel bawah solid yang mengikuti mode terang/gelap, disambung gradasi.
+
+VERSI v37 (16 Desember 2026)
+Perubahan v37: semua kartu Wisata dan UMKM dirombak (foto penuh, sudut membulat, tombol seragam: Lokasi, WhatsApp, Instagram bila ada, dan Lihat detail). Seluruh kartu bisa diklik menuju halaman masing-masing. Ditambah 6 halaman detail (Persawahan, Karawitan Laras Mudo, Sawung Joglo, Katering, Perikanan, Bawang Merah) yang diberi noindex dan tidak masuk sitemap karena isinya masih sedikit; hapus baris noindex di _tools/build.py (p.get("thin")) bila datanya sudah lengkap.
+
 VERSI v36 (16 Desember 2026)
 Perubahan v36: situs dipecah jadi beranda + 5 halaman detail (Goa Ngeleng, Batik Tulus, Kayu Ukir Pak Sumarno, Bakso Beranak Pak Man, Bakso Bakar Ika) dengan tombol Google Maps; ditambah sitemap.xml, robots.txt, canonical, og:image, JSON-LD, 404.html, vercel.json (cache), foto diubah ke WebP, font tidak lagi memblokir render, katalog UMKM kini ada di HTML (bukan hanya JavaScript). Tampilan beranda tidak diubah.
 Catatan: sumber untuk membangun ulang ada di folder _tools (python3 _tools/build.py). Folder ini tidak ikut di-deploy (.vercelignore).
