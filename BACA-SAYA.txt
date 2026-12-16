@@ -1,3 +1,7 @@
+VERSI v36 (16 Desember 2026)
+Perubahan v36: situs dipecah jadi beranda + 5 halaman detail (Goa Ngeleng, Batik Tulus, Kayu Ukir Pak Sumarno, Bakso Beranak Pak Man, Bakso Bakar Ika) dengan tombol Google Maps; ditambah sitemap.xml, robots.txt, canonical, og:image, JSON-LD, 404.html, vercel.json (cache), foto diubah ke WebP, font tidak lagi memblokir render, katalog UMKM kini ada di HTML (bukan hanya JavaScript). Tampilan beranda tidak diubah.
+Catatan: sumber untuk membangun ulang ada di folder _tools (python3 _tools/build.py). Folder ini tidak ikut di-deploy (.vercelignore).
+
 VERSI v35 (4 Desember 2026)
 Perubahan v35: judul "Kontak & Lokasi" diganti "Lokasi" (belum ada kontak), teks FAQ disesuaikan.
 Perubahan v34: perbaikan bug judul bagian (h2) yang tidak pernah muncul, halaman tidak lagi bisa digeser ke samping di HP, logo tidak lagi bergoyang (buram).
