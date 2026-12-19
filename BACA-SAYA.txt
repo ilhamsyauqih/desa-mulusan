@@ -1,3 +1,19 @@
+VERSI v55: foto hero Kantor Kalurahan dikembalikan ke foto sebelumnya (versi v53).
+
+VERSI v54: foto hero Kantor Kalurahan diganti dengan foto terbaru (potongan lebih dekat).
+
+VERSI v53: gambar utama hero diganti foto Kantor Kalurahan Mulusan (img/kantor-kalurahan-latar), label diganti "Kantor Kalurahan Mulusan" dengan alamat "Watugilang A, Mulusan, Paliyan, Gunungkidul".
+
+VERSI v52: judul hero menjadi "Jelajah Kalurahan Mulusan" dan deskripsi hero diganti teks baru tentang UMKM dan potensi desa.
+
+VERSI v51: favicon dan logo navbar di beranda memakai alamat relatif supaya tampil saat index.html dibuka langsung dari folder (tanpa server).
+
+VERSI v50: optimasi SEO kata kunci "Mulusan": nama situs di schema jadi Kalurahan Mulusan (alternateName: Mulusan, Desa Mulusan, Desa Wisata Mulusan), og:site_name, meta description dan og:description baru, meta robots beranda, H1 "Kalurahan Mulusan", sitemap lastmod 2026-12-18.
+
+VERSI v49: SEO beranda. Judul menjadi "Kalurahan Mulusan, Paliyan, Gunungkidul - Jelajahi UMKM Lokal dan Potensi Desa" (title dan og:title). Favicon dan logo navbar memakai emblem goa (favicon.ico, favicon-48x48.png, favicon-192x192.png, apple-touch-icon.png di root, img/logo-mulusan.webp untuk navbar). Setelah deploy, minta Google indeks ulang lewat Search Console agar judul dan favicon cepat berubah.
+
+VERSI v48: Foto 1 di hero diganti foto gapura Kalurahan Mulusan, keterangannya "Kalurahan Mulusan".
+
 VERSI v47: konten disinkronkan dengan perubahan teman (web_kkn_desa_mulusan, v44): Sawong Joglo (nama, deskripsi, harga, WhatsApp, Instagram, 4 foto joglo), Katering Mas Andre, Kayu Ukir Pak Sumarno (foto diganti, Maps, WhatsApp), Batik Tulus (tautan Maps), Bakso Bakar Ika (foto lapak), Bawang Merah (deskripsi). Tampilan dan kode tidak diubah. Tautan TikTok Sawong Joglo (@sawongjoglo) belum ditampilkan sebagai tombol karena versi ini belum punya tombol TikTok.
 
 VERSI v46: posisi gulir menu navbar dan penanda menu aktif diperbaiki.

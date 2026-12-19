@@ -365,7 +365,7 @@ header nav{height:58px;gap:12px;position:relative;color:#fff}
 header nav:before{content:"";position:absolute;inset:0 -12px;border-radius:99px;z-index:-1;border:1px solid transparent;transition:background .3s,border-color .3s,box-shadow .3s}
 header.solid nav{color:var(--ink)}
 header.solid nav:before{background:color-mix(in srgb,var(--card) 86%,transparent);border-color:var(--line);box-shadow:0 12px 30px -16px rgba(0,0,0,.4);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%)}
-header .logo{color:inherit}header .logo .ic{color:inherit}header.solid .logo{color:var(--brand)}
+.logo .lgi{width:32px;height:32px;flex:none;display:block}header .logo{color:inherit}header .logo .ic{color:inherit}header.solid .logo{color:var(--brand)}
 header nav>div{gap:8px}
 header nav ul{gap:2px;padding:4px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 header.solid nav ul{background:color-mix(in srgb,var(--brand) 8%,transparent);border-color:var(--line)}
@@ -477,7 +477,7 @@ aside .btn{display:block;text-align:center;margin-top:10px}
 @media (max-width:860px){.artg{grid-template-columns:1fr}aside.side{position:static}}
 /* ===== ikon Lucide ===== */
 .ic{width:1.15em;height:1.15em;flex:none;display:inline-block;vertical-align:-.2em}
-.logo{display:inline-flex;align-items:center;gap:8px}.logo .ic{width:24px;height:24px;color:var(--brand);vertical-align:0}
+.logo{display:inline-flex;align-items:center;gap:8px}.logo .ic{width:24px;height:24px;color:var(--brand);vertical-align:0}.logo .lgi{width:32px;height:32px;flex:none;display:block}
 #theme{display:inline-grid;place-items:center}#theme .ic,#menu .ic{display:block;width:20px;height:20px;vertical-align:0}#menu .ic{margin:0 auto}
 #theme .i-sun{display:none}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #theme .i-moon{display:none}:root:not([data-theme="light"]) #theme .i-sun{display:block}}

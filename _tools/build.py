@@ -2,7 +2,7 @@
 import re,json,os,subprocess,html,urllib.parse as up,shutil
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));os.chdir(R)
-BASE="https://desamulusan.web.id";TODAY="2026-12-16";SRC="_tools/img-src"
+BASE="https://desamulusan.web.id";TODAY="2026-12-18";SRC="_tools/img-src"
 # ---- ikon Lucide (inline SVG dari _tools/lucide/*.svg, lisensi ISC)
 def _svg(n):
     x=open(f"_tools/lucide/{n}.svg",encoding="utf8").read()
@@ -116,7 +116,7 @@ aside .btn{display:block;text-align:center;margin-top:10px}
 @media (max-width:860px){.artg{grid-template-columns:1fr}aside.side{position:static}}
 /* ===== ikon Lucide ===== */
 .ic{width:1.15em;height:1.15em;flex:none;display:inline-block;vertical-align:-.2em}
-.logo{display:inline-flex;align-items:center;gap:8px}.logo .ic{width:24px;height:24px;color:var(--brand);vertical-align:0}
+.logo{display:inline-flex;align-items:center;gap:8px}.logo .ic{width:24px;height:24px;color:var(--brand);vertical-align:0}.logo .lgi{width:32px;height:32px;flex:none;display:block}
 #theme{display:inline-grid;place-items:center}#theme .ic,#menu .ic{display:block;width:20px;height:20px;vertical-align:0}#menu .ic{margin:0 auto}
 #theme .i-sun{display:none}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #theme .i-moon{display:none}:root:not([data-theme="light"]) #theme .i-sun{display:block}}
@@ -180,7 +180,7 @@ css+="\n"+EXTRA
 open("style.css","w",encoding="utf8").write(css)
 # ---- potongan bersama
 NAV='''<a class="skip" href="#isi">Lewati ke konten</a>
-<header><div class="wrap"><nav aria-label="Navigasi utama"><a class="logo" href="/">[[i:tree-pine]]<span class="lt"><span class="hm">Desa </span>Mulusan</span></a><div style="display:flex;align-items:center;min-width:0"><ul id="mainnav"><li><a href="/">Beranda</a></li><li><a href="/#profil">Profil</a></li><li><a href="/#wisata">Wisata</a></li><li><a href="/#umkm">UMKM</a></li><li><a href="/#galeri">Galeri</a></li><li><a href="/#faq">Tanya Jawab</a></li><li class="m-only"><a href="/#kontak">Lokasi</a></li></ul><button id="theme" aria-label="Ganti tema terang/gelap" aria-pressed="false" title="Ganti tema">[[i:moon:i-moon]][[i:sun:i-sun]]</button><button id="menu" aria-label="Buka menu" aria-expanded="false" aria-controls="mainnav">[[i:menu:i-open]][[i:x:i-close]]</button><a class="navcta" href="/#kontak">Lokasi<span>[[i:arrow-right]]</span></a></div></nav></div></header><script>(function(){var h=document.querySelector("header");function f(){h.classList.toggle("solid",scrollY>(h.classList.contains("solid")?8:32)||!document.querySelector(".hero,.phero"))}addEventListener("scroll",f,{passive:true});document.addEventListener("DOMContentLoaded",f);f()})()</script>'''
+<header><div class="wrap"><nav aria-label="Navigasi utama"><a class="logo" href="/"><img src="/img/logo-mulusan.webp" alt="" width="32" height="32" class="lgi"><span class="lt"><span class="hm">Desa </span>Mulusan</span></a><div style="display:flex;align-items:center;min-width:0"><ul id="mainnav"><li><a href="/">Beranda</a></li><li><a href="/#profil">Profil</a></li><li><a href="/#wisata">Wisata</a></li><li><a href="/#umkm">UMKM</a></li><li><a href="/#galeri">Galeri</a></li><li><a href="/#faq">Tanya Jawab</a></li><li class="m-only"><a href="/#kontak">Lokasi</a></li></ul><button id="theme" aria-label="Ganti tema terang/gelap" aria-pressed="false" title="Ganti tema">[[i:moon:i-moon]][[i:sun:i-sun]]</button><button id="menu" aria-label="Buka menu" aria-expanded="false" aria-controls="mainnav">[[i:menu:i-open]][[i:x:i-close]]</button><a class="navcta" href="/#kontak">Lokasi<span>[[i:arrow-right]]</span></a></div></nav></div></header><script>(function(){var h=document.querySelector("header");function f(){h.classList.toggle("solid",scrollY>(h.classList.contains("solid")?8:32)||!document.querySelector(".hero,.phero"))}addEventListener("scroll",f,{passive:true});document.addEventListener("DOMContentLoaded",f);f()})()</script>'''
 NAV=sub(NAV)
 FL="".join(f'<a href="/{p["path"]}/">{e(p["n"])}</a>' for p in P.values() if not p.get("thin"))
 FOOT=f'<footer><div class="wrap">© 2026 Desa Wisata Mulusan · Disusun berdasarkan pengalaman mahasiswa KKNT Kelompok 19, Universitas Duta Bangsa Surakarta, 2026<div class="fl" aria-label="Halaman">{FL}</div><br><a href="/">Beranda</a></div></footer>'
@@ -244,10 +244,10 @@ def page(p):
 <link rel="canonical" href="{url}">
 {'<meta name="robots" content="noindex,follow">' if p.get("thin") else ""}
 <meta name="theme-color" content="#17234a"><meta name="color-scheme" content="light dark">
-<meta property="og:locale" content="id_ID"><meta property="og:type" content="article"><meta property="og:site_name" content="Desa Wisata Mulusan">
+<meta property="og:locale" content="id_ID"><meta property="og:type" content="article"><meta property="og:site_name" content="Kalurahan Mulusan">
 <meta property="og:title" content="{e(p["title"])}"><meta property="og:description" content="{e(p["desc"])}"><meta property="og:url" content="{url}"><meta property="og:image" content="{oi}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{oi}">
-<link rel="icon" href="{FAV}">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="/favicon-48x48.png" sizes="48x48"><link rel="icon" type="image/png" href="/favicon-192x192.png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {THEME}
 {lds}
 <link rel="preload" as="image" href="{img}" fetchpriority="high">
@@ -305,14 +305,15 @@ function renderChips'''
 s,nn=re.subn(r'function render\(\)\{.*?\n\}\nfunction renderChips',lambda m:NR,s,1,flags=re.S);assert nn==1
 ls=s.split("\n");ix=[i for i,l in enumerate(ls) if l.lstrip().startswith('<div class="card rv"><div class="ph"')];assert len(ix)==3
 ls[ix[0]]="".join(card(u) for u in W);ls[ix[1]]=ls[ix[2]]=None;s="\n".join(l for l in ls if l is not None)
-HT="Desa Mulusan, Paliyan, Gunungkidul – Desa Wisata, Goa Ngeleng &amp; UMKM"
-HD="Desa Wisata Mulusan, Paliyan, Gunungkidul: profil desa, Goa Ngeleng, persawahan, dan katalog UMKM warga (Batik Tulus, kayu ukir, bakso). Disusun oleh mahasiswa KKNT UDB Surakarta 2026."
-rep("<title>Desa Wisata Mulusan – Paliyan, Gunungkidul</title>",f"<title>{HT}</title>")
-rep('<meta name="twitter:card" content="summary">','<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+BASE+'/img/og/goa-ngeleng-mulut.jpg"><meta property="og:image" content="'+BASE+'/img/og/goa-ngeleng-mulut.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="'+BASE+'/"><meta property="og:site_name" content="Desa Wisata Mulusan"><link rel="canonical" href="'+BASE+'/">')
-rep('content="Desa Wisata Mulusan – Paliyan, Gunungkidul">',f'content="{HT}">')
-s=re.sub(r'(<meta property="og:description" content=")[^"]*"',r'\1'+HD[:140].rsplit(" ",1)[0]+'"',s,1)
+HT="Kalurahan Mulusan, Paliyan, Gunungkidul - Jelajahi UMKM Lokal dan Potensi Desa"
+HD="Kalurahan Mulusan di Paliyan, Gunungkidul, DIY: profil kalurahan, wisata Goa Ngeleng, persawahan, dan katalog UMKM warga (batik, kayu ukir, bakso)."
+OGD="Kenali Kalurahan Mulusan, Paliyan, Gunungkidul: Goa Ngeleng, persawahan, dan katalog UMKM warga."
+rep("<title>Kalurahan Mulusan, Paliyan, Gunungkidul - Jelajahi UMKM Lokal dan Potensi Desa</title>",f"<title>{HT}</title>")
+rep('<meta name="twitter:card" content="summary">','<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+BASE+'/img/og/goa-ngeleng-mulut.jpg"><meta property="og:image" content="'+BASE+'/img/og/goa-ngeleng-mulut.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="'+BASE+'/"><meta property="og:site_name" content="Kalurahan Mulusan"><link rel="canonical" href="'+BASE+'/"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">')
+rep('content="'+"Kalurahan Mulusan, Paliyan, Gunungkidul - Jelajahi UMKM Lokal dan Potensi Desa"+'">',f'content="{HT}">')
+s=re.sub(r'(<meta property="og:description" content=")[^"]*"',r'\1'+OGD+'"',s,1)
 s=re.sub(r'(<meta name="description" content=")[^"]*"',r'\1'+HD+'"',s,1)
-home_ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":BASE+"/#web","url":BASE+"/","name":"Desa Wisata Mulusan","inLanguage":"id"},{"@type":"TouristDestination","@id":BASE+"/#desa","name":"Desa Wisata Mulusan","url":BASE+"/","image":BASE+"/img/og/goa-ngeleng-mulut.jpg","description":"Desa wisata di Kapanewon Paliyan, Kabupaten Gunungkidul, DI Yogyakarta: Goa Ngeleng, persawahan, dan UMKM warga.","address":{"@type":"PostalAddress","addressLocality":"Paliyan","addressRegion":"DI Yogyakarta","addressCountry":"ID"},"includesAttraction":[{"@type":"TouristAttraction","name":"Goa Ngeleng","url":BASE+"/wisata/goa-ngeleng/"}]}]}
+home_ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":BASE+"/#web","url":BASE+"/","name":"Kalurahan Mulusan","alternateName":["Mulusan","Desa Mulusan","Desa Wisata Mulusan"],"inLanguage":"id"},{"@type":"TouristDestination","@id":BASE+"/#desa","name":"Kalurahan Mulusan","alternateName":["Mulusan","Desa Mulusan","Desa Wisata Mulusan"],"url":BASE+"/","image":BASE+"/img/og/goa-ngeleng-mulut.jpg","description":"Desa wisata di Kapanewon Paliyan, Kabupaten Gunungkidul, DI Yogyakarta: Goa Ngeleng, persawahan, dan UMKM warga.","address":{"@type":"PostalAddress","addressLocality":"Paliyan","addressRegion":"DI Yogyakarta","addressCountry":"ID"},"includesAttraction":[{"@type":"TouristAttraction","name":"Goa Ngeleng","url":BASE+"/wisata/goa-ngeleng/"}]}]}
 s=re.sub(r'<script type="application/ld\+json">.*?</script>','<script type="application/ld+json">'+json.dumps(home_ld,ensure_ascii=False,separators=(",",":"))+"</script>",s,1,flags=re.S)
 s=re.sub(r'<link rel="preconnect" href="https://fonts.googleapis.com">.*?display=swap">',lambda m:FONT,s,1,flags=re.S)
 rep("</style>\n<script>try{var t","</style>\n<script>try{var t") if False else None
