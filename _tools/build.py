@@ -73,11 +73,11 @@ P={
  sub="Lapak jajanan bakar milik Bu Ika, camilan mulai Rp1.000 per tusuk.",
  q="Bakso Bakar Ika Mulusan Paliyan",jam="Setiap hari, 10.00–22.00",ld="FoodEstablishment")}
 W=[dict(n="Goa Ngeleng",c="Wisata alam",img="img/goa-ngeleng.jpg",alt="Penjelajah di dalam Goa Ngeleng",d=P["goa-ngeleng"]["d"],k="v",kn=P["goa-ngeleng"]["kn"],g=["#8a7a5e","#c9b68a"],ig="wisatagoangeleng"),
- dict(n="Karawitan Laras Mudo",c="Budaya",img="img/karawitan-laras-mudo.svg",d="Kesenian karawitan yang melibatkan siswa SD dan MTs untuk melestarikan budaya.",k="vl",kn="Nama kelompok dan keterlibatan siswa SD/MTs belum ditemukan di sumber online. Tanyakan ke perangkat kalurahan.",g=["#6b4c8a","#b9a1d1"]),
+ dict(n="Karawitan Laras Mudo",c="Budaya",img="img/karawitan-gamelan.jpg",alt="Latihan karawitan bersama di balai pertemuan Mulusan",d="Kesenian karawitan yang melibatkan siswa SD dan MTs untuk melestarikan budaya.",k="vl",kn="Nama kelompok dan keterlibatan siswa SD/MTs belum ditemukan di sumber online. Tanyakan ke perangkat kalurahan.",g=["#6b4c8a","#b9a1d1"]),
  dict(n="Persawahan",c="Alam",img="img/bawang-merah-kartu.jpg",alt="Petani menyiram lahan bawang merah di Mulusan",d="Persawahan termasuk potensi lokal desa. Sebagian besar warga bermata pencaharian sebagai petani.",k="s",g=["#3f8a5a","#cfe3a1"],m="https://www.google.com/maps/search/?api=1&query=-8.003083,110.542667")]
 W_=("Wisata","/#wisata")
 P["persawahan"]=dict(path="wisata/persawahan",n="Persawahan",crumb=W_,thin=1,hero="bawang-merah-penuh",q="Persawahan Mulusan Paliyan Gunungkidul")
-P["karawitan-laras-mudo"]=dict(path="wisata/karawitan-laras-mudo",n="Karawitan Laras Mudo",crumb=W_,thin=1,q="")
+P["karawitan-laras-mudo"]=dict(path="wisata/karawitan-laras-mudo",n="Karawitan Laras Mudo",crumb=W_,thin=1,hero="karawitan-gamelan",q="")
 P["sawung-joglo"]=dict(path="umkm/sawung-joglo",n="Sawong Joglo",thin=1,pre="joglo",q="")
 P["katering"]=dict(path="umkm/katering",n="Katering Mas Andre",thin=1,q="")
 P["perikanan"]=dict(path="umkm/perikanan",n="Perikanan",thin=1,q="Perikanan Mulusan Paliyan Gunungkidul")
