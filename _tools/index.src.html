@@ -298,8 +298,6 @@ dialog#lb[open]::backdrop{animation:fade .35s}
 /* tentang situs */
 .kknt{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);color:#fff;font-size:13.5px;line-height:1.4;max-width:100%}
 .kknote{margin-top:14px;padding:12px 16px;border-left:4px solid var(--brand2);border-radius:10px;background:color-mix(in srgb,var(--brand2) 14%,transparent);font-size:14.5px}
-.leaves{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.leaves i{position:absolute;top:-8%;font-style:normal;opacity:0;will-change:transform}
 .cue{display:none}
 .ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);pointer-events:none}
 .sl{transition:opacity .5s,transform .5s}
@@ -308,8 +306,6 @@ dialog#lb[open]::backdrop{animation:fade .35s}
 @keyframes kkglow{50%{box-shadow:0 0 0 8px rgba(224,164,58,.18)}}
 .kk-ico{display:inline-block;animation:cap 3s ease-in-out infinite;transform-origin:50% 80%}
 @keyframes cap{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-14deg) translateY(-2px)}80%{transform:rotate(10deg)}90%{transform:rotate(-6deg)}}
-.leaves i{animation:fall linear infinite}
-@keyframes fall{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}10%{opacity:.8}50%{transform:translate3d(40px,48vh,0) rotate(180deg)}100%{transform:translate3d(-30px,105vh,0) rotate(360deg);opacity:0}}
 .cue{display:block;position:absolute;right:20px;bottom:-40px;width:26px;height:42px;border:2px solid rgba(255,255,255,.7);border-radius:14px;animation:rise 1s 1.2s both}
 .cue span{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:4px;background:#fff;animation:wheel 1.8s ease-in-out infinite}
 @keyframes wheel{0%{transform:translateY(0);opacity:1}80%,100%{transform:translateY(16px);opacity:0}}
@@ -337,14 +333,10 @@ nav ul a:hover:after,nav ul a.act:after{transform:scaleX(1)}
 /* v34: perbaikan */
 html,body{overflow-x:clip}
 /* v32: animasi tambahan */
-.flies{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.flies i{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 10px 3px rgba(255,220,130,.7);opacity:0}
 .card{position:relative}
 .card:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;z-index:2;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(224,164,58,.18),transparent 70%)}
 .card:hover:before{opacity:1}
 @media (prefers-reduced-motion:no-preference){
-.flies i{animation:fly var(--d,9s) ease-in-out var(--dl,0s) infinite}
-@keyframes fly{0%,100%{opacity:0;transform:translate(0,0) scale(.6)}20%,80%{opacity:.95}50%{transform:translate(var(--dx,30px),var(--dy,-40px)) scale(1.15)}}
 .hero h1{background:linear-gradient(100deg,#fff 42%,#ffe3a0 50%,#fff 58%) 120% 0/250% 100% no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:rise .9s cubic-bezier(.2,.8,.2,1) .25s both,sheen 7s ease-in-out 1.6s infinite}
 @keyframes sheen{0%,55%{background-position:120% 0}100%{background-position:-40% 0}}
 .hero-facts span{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
@@ -422,7 +414,6 @@ div.phero{padding-top:104px}.art>.wrap>h1{margin-top:60px}.artg aside.side{top:9
 .hero-bg{position:absolute;top:0;bottom:0;right:0;left:26%;z-index:0}
 .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
 .hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--hero1) 0,color-mix(in srgb,var(--hero1) 88%,transparent) 10%,color-mix(in srgb,var(--hero2) 46%,transparent) 26%,transparent 48%),linear-gradient(180deg,rgba(6,28,16,.68),transparent 26%,transparent 62%,rgba(6,28,16,.5))}
-.hero .leaves,.hero .flies{z-index:1;right:auto;width:48%;-webkit-mask:linear-gradient(90deg,#000 70%,transparent);mask:linear-gradient(90deg,#000 70%,transparent)}
 .hero .wrap{z-index:3;width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
 .htext{min-width:0;text-shadow:0 1px 14px rgba(5,30,16,.45)}
 .htext .btn{text-shadow:none}
@@ -430,6 +421,9 @@ div.phero{padding-top:104px}.art>.wrap>h1{margin-top:60px}.artg aside.side{top:9
 .shot{position:relative;margin:0;width:108px;height:142px;flex:none;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.45);background:linear-gradient(160deg,rgba(255,255,255,.26),rgba(12,50,30,.5));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 18px 36px -18px rgba(0,0,0,.6)}
 .shot.big{width:172px;height:172px}
 .htext h1{text-shadow:none}
+/* ===== v66: lapisan batik statis (pengganti daun & kunang-kunang) ===== */
+.hero-batik{position:absolute;top:0;bottom:0;left:0;width:62%;z-index:1;pointer-events:none;opacity:.11;background:url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%2772%27%20height=%2772%27%20viewBox=%270%200%2072%2072%27%20fill=%27none%27%20stroke=%27%23fff%27%20stroke-width=%271%27%3E%3Cellipse%20cx=%2736%27%20cy=%2718%27%20rx=%279%27%20ry=%2717%27/%3E%3Cellipse%20cx=%2736%27%20cy=%2754%27%20rx=%279%27%20ry=%2717%27/%3E%3Cellipse%20cx=%2718%27%20cy=%2736%27%20rx=%2717%27%20ry=%279%27/%3E%3Cellipse%20cx=%2754%27%20cy=%2736%27%20rx=%2717%27%20ry=%279%27/%3E%3Cellipse%20cx=%2736%27%20cy=%2718%27%20rx=%273.4%27%20ry=%279%27/%3E%3Cellipse%20cx=%2736%27%20cy=%2754%27%20rx=%273.4%27%20ry=%279%27/%3E%3Cellipse%20cx=%2718%27%20cy=%2736%27%20rx=%279%27%20ry=%273.4%27/%3E%3Cellipse%20cx=%2754%27%20cy=%2736%27%20rx=%279%27%20ry=%273.4%27/%3E%3Cg%20fill=%27%23fff%27%20stroke=%27none%27%3E%3Ccircle%20cx=%2736%27%20cy=%2736%27%20r=%272.6%27/%3E%3Ccircle%20cx=%270%27%20cy=%270%27%20r=%272.2%27/%3E%3Ccircle%20cx=%2772%27%20cy=%270%27%20r=%272.2%27/%3E%3Ccircle%20cx=%270%27%20cy=%2772%27%20r=%272.2%27/%3E%3Ccircle%20cx=%2772%27%20cy=%2772%27%20r=%272.2%27/%3E%3C/g%3E%3C/svg%3E") 0 0/72px 72px;-webkit-mask:linear-gradient(90deg,#000 28%,transparent 100%);mask:linear-gradient(90deg,#000 28%,transparent 100%)}
+@media (max-width:720px){.hero-batik{top:330px;width:100%;opacity:.12;background-size:56px 56px;-webkit-mask:linear-gradient(transparent,#000 110px);mask:linear-gradient(transparent,#000 110px)}}
 /* ===== v59: tipografi & tombol hero (kombinasi sans + serif italic) ===== */
 .htext h1{font-family:Montserrat,"Plus Jakarta Sans",sans-serif;font-weight:300;font-size:clamp(2.5rem,7vw,4.6rem);line-height:1.02;letter-spacing:.015em;margin-bottom:22px}
 .htext h1 span{display:block}
@@ -473,7 +467,6 @@ div.phero{padding-top:104px}.art>.wrap>h1{margin-top:60px}.artg aside.side{top:9
   .hero{padding:300px 0 84px}
   .hero-bg{left:0;top:0;bottom:auto;height:400px}
   .hero-bg:after{background:linear-gradient(180deg,rgba(6,28,16,.5),transparent 30%,transparent 50%,color-mix(in srgb,var(--hero1) 80%,transparent) 76%,var(--hero1))}
-  .hero .leaves,.hero .flies{top:330px;width:100%;-webkit-mask:linear-gradient(transparent,#000 60px);mask:linear-gradient(transparent,#000 60px)}
 }
 @media (max-height:480px) and (orientation:landscape){header,header:hover{position:absolute}.hero{padding:96px 0 70px;min-height:0}}
 @media print{.hero-bg,.hshots{display:none}}
@@ -528,6 +521,7 @@ header .navcta span{transition:color var(--nt),background-color var(--nt)}
 <main>
 <div class="hero" id="beranda"><svg class="scene" viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false"><defs><path id="bt" d="M0 0C-6-9-18-11-26-4C-20-5-15-1-13 5C-9-1-4-2 0 3C4-2 9-1 13 5C15-1 20-5 26-4C18-11 6-9 0 0Z" fill="#070b1a"/><radialGradient id="gl"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs><circle cx="860" cy="420" r="230" fill="url(#gl)"/><circle cx="860" cy="420" r="78" fill="#ffd98a"/><path d="M0 470L120 420 260 455 420 390 560 440 700 400 860 450 1010 395 1200 440V700H0Z" fill="#3d3f86" opacity=".75"/><path d="M0 540Q90 440 190 520Q280 410 400 530Q520 440 640 540Q760 420 880 520Q1010 430 1200 540V700H0Z" fill="#26306a"/><path d="M480 700Q690 470 900 478Q1100 488 1200 560V700Z" fill="#121a3c"/><ellipse cx="860" cy="562" rx="62" ry="34" fill="#04060d"/><g transform="translate(860 556)"><g class="bat" style="--dx:-420px;--dy:-330px;--s:1.1;--d:0s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-300px;--dy:-420px;--s:0.8;--d:0.5s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-520px;--dy:-230px;--s:0.9;--d:1.1s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-180px;--dy:-300px;--s:1;--d:1.6s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:260px;--dy:-380px;--s:0.9;--d:0.3s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:380px;--dy:-260px;--s:1.05;--d:0.9s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:120px;--dy:-450px;--s:0.7;--d:1.4s"><use href="#bt" class="flap"/></g></g><g transform="translate(860 556)"><g class="bat" style="--dx:-60px;--dy:-350px;--s:0.85;--d:2.0s"><use href="#bt" class="flap"/></g></g><path d="M0 630Q300 590 600 625T1200 610V700H0Z" fill="#1a4d3a"/><path d="M0 660Q300 630 600 655T1200 645V700H0Z" fill="#23684a"/><path d="M0 686Q300 666 600 683T1200 676V700H0Z" style="fill:var(--bg)"/></svg>
 <div class="hero-bg"><img src="img/kantor-kalurahan-latar.webp" srcset="img/kantor-kalurahan-latar-s.webp 600w, img/kantor-kalurahan-latar.webp 1161w" sizes="(max-width:720px) 150vw, 75vw" alt="Gapura dan papan nama Kantor Kalurahan Mulusan di Paliyan, Gunungkidul" width="1161" height="729" fetchpriority="high" decoding="async"></div>
+<div class="hero-batik" aria-hidden="true"></div>
 <div class="geo"><span class="geo-line" aria-hidden="true"></span><div class="geo-card"><strong>Kantor Kalurahan Mulusan</strong><span>Watugilang A, Mulusan, Paliyan, Gunungkidul</span></div></div><div class="wrap">
   <div class="htext">
   <!-- SLOT AKSARA ATAS: isi dengan <img src="img/NAMA-FILE.webp" alt="Aksara Jawa" width="..." height="..." decoding="async"> di dalam elemen di bawah. Selama kosong, slot ini otomatis tidak memakan ruang. -->
@@ -553,12 +547,12 @@ header .navcta span{transition:color var(--nt),background-color var(--nt)}
   <p class="lead">Mulusan adalah kalurahan (desa) di Kapanewon Paliyan, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Sebagian besar warganya bertani, dan potensi wisatanya dikelola oleh Kelompok Sadar Wisata (Pokdarwis).</p>
   <p class="kknote"><b>Tentang situs ini.</b> Isi situs ini berdasarkan pengalaman dan kunjungan langsung mahasiswa KKNT Kelompok 19, Universitas Duta Bangsa Surakarta, 2026, ditambah sumber resmi kalurahan. Bagian bertanda “Perlu verifikasi” masih perlu dicek ke pihak desa.</p>
   <div class="stats">
-    <div class="stat"><b>±1.000 ha</b><span>Luas wilayah</span><span class="mk v" title="BPS (data 2014): 7,79 km² ≈ 779 ha">Perlu verifikasi</span></div>
+    <div class="stat"><b>668,7 ha</b><span>Luas wilayah</span></div>
     <div class="stat"><b>6</b><span>Padukuhan</span></div>
     <div class="stat"><b>29</b><span>RT</span></div>
-    <div class="stat"><b>±5.600</b><span>Jiwa (data kalurahan)</span><span class="mk v" title="Dukcapil 2024 sem. 2: 5.355 jiwa">Perlu verifikasi</span></div>
+    <div class="stat"><b>5.535</b><span>Jiwa (Juni 2026)</span></div>
   </div>
-  <p class="mkn">Catatan data: luas wilayah tercatat ±1.000 ha (UGM, Jadesta) tetapi 7,79 km² (≈779 ha) menurut BPS. Jumlah penduduk tercatat 5.600 (data kalurahan) dan 5.355 (Dukcapil 2024). Angka resmi dan tahunnya menunggu konfirmasi kalurahan. Jumlah 6 padukuhan dan 29 RT dalam 6 RW sudah konsisten di beberapa sumber.</p>
+  <p><a class="btn p" href="/profil/">Lihat profil lengkap dan bagan pemerintahan</a></p>
   <div class="two">
     <div class="box"><h3>Empat program Desa Mandiri Budaya</h3>
       <div class="pillars"><span>Desa Budaya</span><span>Desa Wisata</span><span>Desa Prima</span><span>Desa Preneur</span></div>
@@ -823,11 +817,6 @@ upd();
 (function(){
 var RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
 if(RM)return;
-var h=document.querySelector(".hero");
-if(h){var L=document.createElement("div");L.className="leaves";L.setAttribute("aria-hidden","true");
- var em=['[[i:leaf]]','[[i:sprout]]','[[i:leaf]]'];
- for(var i=0;i<14;i++){var e=document.createElement("i");e.innerHTML=em[i%3];e.style.left=(Math.random()*96)+"%";e.style.fontSize=(12+Math.random()*14)+"px";e.style.animationDuration=(9+Math.random()*9)+"s";e.style.animationDelay=(-Math.random()*14)+"s";L.appendChild(e)}
- h.insertBefore(L,h.firstChild);if(getComputedStyle(h).position==="static")h.style.position="relative"}
 document.addEventListener("pointerdown",function(e){var b=e.target.closest&&e.target.closest(".btn");if(!b)return;var r=b.getBoundingClientRect(),d=Math.max(r.width,r.height),s=document.createElement("span");s.className="ripple";s.style.cssText="width:"+d+"px;height:"+d+"px;left:"+(e.clientX-r.left-d/2)+"px;top:"+(e.clientY-r.top-d/2)+"px";b.appendChild(s);setTimeout(function(){s.remove()},650)});
 [].forEach.call(document.querySelectorAll(".stat"),function(el,i){el.style.setProperty("--i",i)});
 })();
@@ -889,11 +878,6 @@ document.addEventListener("click",function(e){var b=e.target.closest&&e.target.c
 afterRender();
 if(!R&&matchMedia("(hover:hover) and (pointer:fine)").matches){document.addEventListener("pointermove",function(e){var c=e.target.closest&&e.target.closest(".card");if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty("--ry",(((e.clientX-r.left)/r.width-.5)*6).toFixed(2)+"deg");c.style.setProperty("--rx",(-((e.clientY-r.top)/r.height-.5)*6).toFixed(2)+"deg")},{passive:true})}
 
-/* v32: kunang-kunang + sorotan kursor */
-var hh=document.querySelector(".hero");
-if(hh&&!R){var F=document.createElement("div");F.className="flies";F.setAttribute("aria-hidden","true");
- for(var k=0;k<16;k++){var f=document.createElement("i"),st=f.style;st.left=(Math.random()*96+2).toFixed(1)+"%";st.top=(Math.random()*70+10).toFixed(1)+"%";var z=(Math.random()*3+3).toFixed(1);st.width=st.height=z+"px";st.setProperty("--d",(Math.random()*6+7).toFixed(1)+"s");st.setProperty("--dl",(-Math.random()*10).toFixed(1)+"s");st.setProperty("--dx",(Math.random()*80-40).toFixed(0)+"px");st.setProperty("--dy",(-Math.random()*70-10).toFixed(0)+"px");F.appendChild(f)}
- hh.insertBefore(F,hh.firstChild)}
 if(!R&&matchMedia("(hover:hover) and (pointer:fine)").matches){document.addEventListener("pointermove",function(e){var c=e.target.closest&&e.target.closest(".card");if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")},{passive:true})}
 })();
 </script>

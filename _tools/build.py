@@ -323,7 +323,7 @@ s=re.sub(r'<footer><div class="wrap">(.*?)<br><a href="#beranda">',lambda m:'<fo
 s=re.sub(r'(img/[\w-]+)\.jpg',r'\1.webp',s)
 open("index.html","w",encoding="utf8").write(s.replace("\n","\r\n") if False else s)
 # ---- sitemap/robots/vercel
-urls=[("",1.0)]+[(p["path"]+"/",0.8) for p in P.values() if not p.get("thin")]
+urls=[("",1.0)]+[(p["path"]+"/",0.8) for p in P.values() if not p.get("thin")]+[("profil/",0.9)]
 open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority></url>\n" for u,pr in urls)+"</urlset>\n")
 open("robots.txt","w").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 json.dump({"cleanUrls":True,"trailingSlash":True,"headers":[{"source":"/img/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=2592000"}]},{"source":"/style.css","headers":[{"key":"Cache-Control","value":"public, max-age=86400"}]},{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]}]},open("vercel.json","w"),indent=1)

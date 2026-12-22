@@ -1,3 +1,5 @@
+VERSI v67: halaman baru /profil/ (wilayah, penduduk, visi misi, bagan pemerintahan) dari LPP 2018-2026; angka luas dan penduduk di beranda diperbarui. Halaman profil dibuat dengan python3 _tools/profil.py. Catatan: menjalankan build.py akan menimpa perubahan manual pada index.html/style.css yang belum ada di sumber.
+
 VERSI v55: foto hero Kantor Kalurahan dikembalikan ke foto sebelumnya (versi v53).
 
 VERSI v54: foto hero Kantor Kalurahan diganti dengan foto terbaru (potongan lebih dekat).
